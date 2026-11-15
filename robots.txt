@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://janvijindal.com/sitemap.xml
