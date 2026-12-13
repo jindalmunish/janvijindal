@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="ivory-gold">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -9,6 +9,16 @@
   <!-- STAGING PROTECTION: Flip to 'index, follow' on final launch to www.janvijindal.in -->
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://www.janvijindal.in/media/2025/">
+
+  <!-- Instant theme restore (zero flash on page switch) -->
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('jj_preview_theme');
+        if (saved) document.documentElement.setAttribute('data-theme', saved);
+      } catch(e) {}
+    })();
+  </script>
 
   <!-- Open Graph & Social Previews -->
   <meta property="og:type" content="website">
@@ -60,35 +70,66 @@
 }
 </script>
 </head>
-<body class="antialiased selection:bg-amber-400/30 selection:text-amber-100">
+<body class="antialiased">
 
-  <!-- Elegant Sticky Navigation -->
-  <nav class="sticky top-0 z-50 bg-[#06070B]/85 backdrop-blur-2xl border-b border-white/[0.08]">
+  <!-- TEST-SITE 5-THEME COLOUR SELECTOR BAR (For Janvi's Live Preview) -->
+  <div class="theme-preview-bar py-2 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+      <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider t-muted shrink-0">
+        <span>Preview Theme:</span>
+      </span>
+      <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar w-full md:w-auto md:justify-end py-0.5" role="group" aria-label="Choose Colour Theme">
+        <button type="button" class="theme-pill-btn" data-set-theme="ivory-gold">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #FAF8F4 45%, #C88A1E 55%);"></span>
+          <span>1. Ivory &amp; Gold</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="apple-snow">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #FFFFFF 45%, #0066CC 55%);"></span>
+          <span>2. Apple Snow</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="blush-rose">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #FDF8F7 45%, #B24C63 55%);"></span>
+          <span>3. Blush &amp; Rose</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="sage-cream">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #F6F9F6 45%, #1A6B4E 55%);"></span>
+          <span>4. Sage &amp; Emerald</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="indigo-marigold">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #F7F8FC 45%, #C96A0A 55%);"></span>
+          <span>5. Indigo &amp; Marigold</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Light Editorial Navigation -->
+  <nav class="sticky top-0 z-50 t-nav">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
       
       <!-- Brand Identity -->
       <a href="../../" class="flex items-center gap-3 group shrink-0">
-        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 flex items-center justify-center font-display font-black text-slate-950 text-base shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+        <div class="w-10 h-10 rounded-2xl t-btn-primary flex items-center justify-center font-display font-black text-base group-hover:scale-105 transition-transform">
           JJ
         </div>
         <div class="leading-tight">
-          <span class="font-display font-bold text-base sm:text-lg text-white tracking-tight block group-hover:text-amber-300 transition-colors">JANVI JINDAL</span>
-          <span class="text-[10px] sm:text-[11px] font-semibold text-amber-400/90 tracking-widest uppercase block">11× Guinness World Records</span>
+          <span class="font-display font-bold text-base sm:text-lg t-heading tracking-tight block">JANVI JINDAL</span>
+          <span class="text-[10px] sm:text-[11px] font-bold t-accent tracking-widest uppercase block">11× Guinness World Records</span>
         </div>
       </a>
 
       <!-- Desktop Menu -->
       <div class="hidden xl:flex items-center gap-6 text-[13.5px]">
-        <a href="../../" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Home</a><a href="../../about-me/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">About</a><a href="../../records/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Records</a><a href="../../bhangra-yoga/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Bhangra & Yoga</a><a href="../../academy/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Skating Guide</a><a href="../../media/" class="text-amber-300 font-semibold transition-colors whitespace-nowrap">Media</a><a href="../../gallery/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Gallery</a><a href="../../press-kit/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Press Kit</a>
+        <a href="../../" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Home</a><a href="../../about-me/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">About</a><a href="../../records/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Records</a><a href="../../bhangra-yoga/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Bhangra & Yoga</a><a href="../../academy/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Skating & Parks</a><a href="../../media/" class="t-accent font-bold transition-colors whitespace-nowrap">Media</a><a href="../../gallery/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Gallery</a><a href="../../press-kit/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Press Kit</a>
       </div>
 
       <!-- Desktop CTA + Mobile Trigger -->
       <div class="flex items-center gap-2.5">
-        <a href="../../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl gold-btn font-display font-bold text-xs uppercase tracking-wider touch-target">
+        <a href="../../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl t-btn-primary font-display font-bold text-xs uppercase tracking-wider touch-target">
           Contact
         </a>
         <button id="mobile-nav-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
-          class="xl:hidden w-11 h-11 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 text-slate-200 flex items-center justify-center transition-colors">
+          class="xl:hidden w-11 h-11 rounded-xl t-btn-secondary flex items-center justify-center">
           <svg id="nav-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
           </svg>
@@ -100,23 +141,34 @@
     </div>
 
     <!-- Mobile & Tablet Slide Drawer -->
-    <div id="mobile-nav-drawer" class="hidden xl:hidden bg-[#0A0C12]/98 backdrop-blur-2xl border-b border-white/10 px-4 pt-3 pb-6 space-y-1.5 shadow-2xl">
-      <a href="../../" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a><a href="../../about-me/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About</a><a href="../../records/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Records</a><a href="../../bhangra-yoga/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Bhangra & Yoga</a><a href="../../academy/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Skating Guide</a><a href="../../media/" class="text-amber-300 bg-amber-400/10 border border-amber-400/25 font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">Media</a><a href="../../gallery/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a><a href="../../press-kit/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a><a href="../../contact-me/" class="gold-btn block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact &amp; Inquiries</a>
+    <div id="mobile-nav-drawer" class="hidden xl:hidden px-4 pt-3 pb-6 space-y-1.5 shadow-xl border-b t-border" style="background-color: var(--card);">
+      <a href="../../" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a><a href="../../about-me/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About</a><a href="../../records/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Records</a><a href="../../bhangra-yoga/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Bhangra & Yoga</a><a href="../../academy/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Skating & Parks</a><a href="../../media/" class="t-pill font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">Media</a><a href="../../gallery/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a><a href="../../press-kit/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a><a href="../../contact-me/" class="t-btn-primary block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact &amp; Inquiries</a>
     </div>
   </nav>
 
-      <header class="pt-10 sm:pt-16 pb-12 border-b border-white/[0.08]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <a href="../" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300 hover:text-amber-200">
-            &larr; All Media Years (2018–2026)
-          </a>
-          <h1 class="text-3xl sm:text-5xl font-serif-display font-bold text-white leading-tight">
-            2025 — Making History: 11 Guinness World Records &amp; 2nd State Award
-          </h1>
-          <div class="max-w-4xl space-y-4 pt-2">
-            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">If 2024 planted the seed, <strong class="text-white">2025</strong> was the year it made history. Pushing past even my own benchmarks—including breaking two of my own previous Guinness World Records—I achieved <strong class="text-white">six more Guinness World Records</strong> in high-speed spinning and inline slalom transitions, bringing my tally to <strong class="text-white">11 Guinness World Records</strong>. With this milestone, I became the <strong class="text-white">highest Guinness World Record-holding female in India</strong> and the <strong class="text-white">second-highest among all Indian sportspersons</strong>, behind only the legendary Sachin Tendulkar.</p>
-<p class="text-sm sm:text-base text-slate-300 leading-relaxed">Alongside my Guinness titles, 2025 also brought <strong class="text-white">five more India Book of Records</strong> and an <strong class="text-white">Asia Book of Records</strong> title for my slalom speed and wheelie-spin endurance.</p>
-<p class="text-sm sm:text-base text-slate-300 leading-relaxed">The most emotional honour of the year came on <strong class="text-white">Independence Day, 15 August 2025</strong>, when I was once again conferred both the <strong class="text-white">Chandigarh State Award</strong> and the <strong class="text-white">Municipal Corporation Award</strong>—this time in <strong class="text-white">Sports</strong>. Achieving both top honours twice before turning 18 made me the only public figure in Chandigarh&#x27;s history to earn this distinction. Standing on that stage, remembering the 10-year-old girl who first practiced on Sector 22 footpaths with her father, reminded me that dedication truly knows no limits.</p>
+      <header class="pt-10 sm:pt-16 pb-12 border-b t-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 space-y-5">
+              <a href="../" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider t-accent hover:underline">
+                &larr; All Media Years (2018–2026)
+              </a>
+              <h1 class="text-3xl sm:text-5xl font-serif-display font-bold t-heading leading-tight">
+                2025 — Making History: 11 Guinness World Records &amp; 2nd State Award
+              </h1>
+              <div class="space-y-4 pt-1">
+                <p class="text-sm sm:text-base t-body leading-relaxed">If 2024 planted the seed, <strong class="t-heading">2025</strong> was the year it made history. Pushing past even my own benchmarks—including breaking two of my own previous Guinness World Records—I achieved <strong class="t-heading">six more Guinness World Records</strong> in high-speed spinning and inline slalom transitions, bringing my tally to <strong class="t-heading">11 Guinness World Records</strong>. With this milestone, I became the <strong class="t-heading">highest Guinness World Record-holding female in India</strong> and the <strong class="t-heading">second-highest among all Indian sportspersons</strong>, behind only the legendary Sachin Tendulkar.</p>
+<p class="text-sm sm:text-base t-body leading-relaxed">Alongside my Guinness titles, 2025 also brought <strong class="t-heading">five more India Book of Records</strong> and an <strong class="t-heading">Asia Book of Records</strong> title for my slalom speed and wheelie-spin endurance.</p>
+<p class="text-sm sm:text-base t-body leading-relaxed">The most emotional honour of the year came on <strong class="t-heading">Independence Day, 15 August 2025</strong>, when I was once again conferred both the <strong class="t-heading">Chandigarh State Award</strong> and the <strong class="t-heading">Municipal Corporation Award</strong>—this time in <strong class="t-heading">Sports</strong>. Achieving both top honours twice before turning 18 made me the only public figure in Chandigarh&#x27;s history to earn this distinction. Standing on that stage, remembering the 10-year-old girl who first practiced on Sector 22 footpaths with her father, reminded me that dedication truly knows no limits.</p>
+              </div>
+            </div>
+            <div class="lg:col-span-4 flex justify-center lg:justify-end">
+              <div class="t-card rounded-3xl p-2.5 w-60 sm:w-64">
+                <div class="rounded-2xl overflow-hidden aspect-square">
+                  <img src="../../assets/media_gifs/media_2025.gif" alt="2025 Media Highlight" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </header>
@@ -125,1366 +177,1366 @@
         
 
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <!-- Instant Category Tabs (Zero Page Reloads) -->
-          <div class="flex flex-wrap items-center gap-2 border-b border-white/[0.08] pb-4">
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 touch-target" data-tab="all">All (97)</button>
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target" data-tab="online">Online News (55)</button>
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target" data-tab="video">Video &amp; TV (28)</button>
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target" data-tab="print">Print Press (14)</button>
+          <!-- Clean Category Tabs (Zero Numeric Counts) -->
+          <div class="flex flex-wrap items-center gap-2 border-b t-border pb-4">
+            <button type="button" class="yr-tab t-tab-active px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="all">All Coverage</button>
+            <button type="button" class="yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="online">Online News</button>
+            <button type="button" class="yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="video">Video &amp; TV</button>
+            <button type="button" class="yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="print">Print Press</button>
           </div>
 
           <div id="yr-media-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             
           <a href="https://www.youtube.com/watch?v=I-PGZBbi4io" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">29-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">29-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Keshari Show / Family Connection (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Expert tips and tricks to Skate safely | Janvi Jindal x Adi Keshari | TKS Clip</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Keshari Show / Family Connection (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Expert tips and tricks to Skate safely | Janvi Jindal x Adi Keshari | TKS Clip</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=WAaSbPzpE-c" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">22-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">22-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Keshari Show / Family Connection (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Is Learning Every Language Necessary While Traveling Abroad | Janvi Jindal x Adi Keshari</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Keshari Show / Family Connection (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Is Learning Every Language Necessary While Traveling Abroad | Janvi Jindal x Adi Keshari</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.womenfitness.org/janvi-jindal/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">19-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">19-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Women Fitness Org</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal on Skating, Records, and Resilience</h3>
+              <p class="text-xs font-bold t-accent mb-1">Women Fitness Org</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal on Skating, Records, and Resilience</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://thebetterindia.com/changemakers/indian-women-changemakers-2025-leadership-impact-courage-inspiration-10898949" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Better India</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">10 Inspiring Indian Women Changemakers of 2025</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Better India</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">10 Inspiring Indian Women Changemakers of 2025</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=sXlYEkAX7dU" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">15-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">15-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Keshari Show / Family Connection (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Why Should Every Child Choose a Sport | Janvi Jindal with Kanchan Keshari | TKS Clip</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Keshari Show / Family Connection (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Why Should Every Child Choose a Sport | Janvi Jindal with Kanchan Keshari | TKS Clip</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=68ZLbIx-p_s" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">11-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">11-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Keshari Show / Family Connection (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">17-Year-Old Girl Breaks All Records! Guinness Record Holder | TKS Clips</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Keshari Show / Family Connection (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">17-Year-Old Girl Breaks All Records! Guinness Record Holder | TKS Clips</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=KU_3FUz-xk0" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">07-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">07-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Keshari Show (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">11 Guinness Records at 18! Janvi Jindal&#x27;s Inspiring Story | TKS The Keshari Show</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Keshari Show (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">11 Guinness Records at 18! Janvi Jindal&#x27;s Inspiring Story | TKS The Keshari Show</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=wix8phUnEC4" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">04-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">04-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Nirpakh Post (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">World Record Girl Janvi Jindal: Bhangra On Skates | ਪੰਜਾਬ ਦੀ ਕੁੜੀ ਨੇ ਦੁਨੀਆਂ ਨੂੰ ਹਿਲਾਇਆ</h3>
+              <p class="text-xs font-bold t-accent mb-1">Nirpakh Post (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">World Record Girl Janvi Jindal: Bhangra On Skates | ਪੰਜਾਬ ਦੀ ਕੁੜੀ ਨੇ ਦੁਨੀਆਂ ਨੂੰ ਹਿਲਾਇਆ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=T-792BRjUBA" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">02-Dec-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">02-Dec-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">DD Chandigarh (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Sports Time: Janvi Jindal (Freestyle Skater Player) | स्पोर्ट्स टाइम: जानवी जिंदल</h3>
+              <p class="text-xs font-bold t-accent mb-1">DD Chandigarh (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Sports Time: Janvi Jindal (Freestyle Skater Player) | स्पोर्ट्स टाइम: जानवी जिंदल</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.tv9hindi.com/india/janvi-jindal-became-first-indian-woman-to-set-11-guinness-world-records-in-freestyle-skating-3591298.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">30-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">30-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">TV9 Bharatvarsh (TV9 Hindi)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">चंडीगढ़ की जानवी ने रचा इतिहास, 11 गिनीज वर्ल्ड रिकॉर्ड किए अपने नाम, सचिन तेंदुलकर के बाद दूसरा स्थान</h3>
+              <p class="text-xs font-bold t-accent mb-1">TV9 Bharatvarsh (TV9 Hindi)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">चंडीगढ़ की जानवी ने रचा इतिहास, 11 गिनीज वर्ल्ड रिकॉर्ड किए अपने नाम, सचिन तेंदुलकर के बाद दूसरा स्थान</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=enOeVRZ3ldA" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">29-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">29-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">KADAK (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Skating Girl Janvi Jindal: चंडीगढ़ की जानवी ने रचा इतिहास, 11 Guinness World Records किए अपने नाम</h3>
+              <p class="text-xs font-bold t-accent mb-1">KADAK (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Skating Girl Janvi Jindal: चंडीगढ़ की जानवी ने रचा इतिहास, 11 Guinness World Records किए अपने नाम</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=wBuLTyVpYfQ" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">24-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Sudesh Nain Unfiltered (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Teaser | Janvi Jindal | Freestyle Skater | National Champion | Guinness World Records | Podcast</h3>
+              <p class="text-xs font-bold t-accent mb-1">Sudesh Nain Unfiltered (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Teaser | Janvi Jindal | Freestyle Skater | National Champion | Guinness World Records | Podcast</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.jagran.com/punjab/chandigarh-janvi-jindal-sets-record-11-guinness-world-records-in-freestyle-skating-40046319.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">21-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">21-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Dainik Jagran</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">चंडीगढ़ की जानवी जिंदल ने रचा इतिहास, फ्रीस्टाइल स्केटिंग में 11 गिनीज वर्ल्ड रिकॉर्ड</h3>
+              <p class="text-xs font-bold t-accent mb-1">Dainik Jagran</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">चंडीगढ़ की जानवी जिंदल ने रचा इतिहास, फ्रीस्टाइल स्केटिंग में 11 गिनीज वर्ल्ड रिकॉर्ड</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.etvbharat.com/en/sports/with-11-guinness-records-in-skating-janvi-jindal-of-chandigarh-is-wonder-on-wheels-enn25112002100" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">20-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">20-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ETV Bharat</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">With 11 Guinness Records In Skating, Chandigarh’s Janvi Jindal Is Wonder On Wheels</h3>
+              <p class="text-xs font-bold t-accent mb-1">ETV Bharat</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">With 11 Guinness Records In Skating, Chandigarh’s Janvi Jindal Is Wonder On Wheels</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.rozanaspokesman.com/sports/201125/chandigarhs-janvi-jindal-becomes-youngest-female-indian-sportsperso.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">20-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">20-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Rozana Spokesman</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh&#x27;s Janvi Jindal Becomes Youngest Female Indian Sportsperson to Hold 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">Rozana Spokesman</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh&#x27;s Janvi Jindal Becomes Youngest Female Indian Sportsperson to Hold 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.gktoday.in/question/who-has-become-the-first-indian-female-to-hold-11-guinness-world-recor" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">20-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">20-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">GKToday (English)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Who has become the first Indian female to hold 11 Guinness World Records in freestyle skating?</h3>
+              <p class="text-xs font-bold t-accent mb-1">GKToday (English)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Who has become the first Indian female to hold 11 Guinness World Records in freestyle skating?</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.gktoday.in/question/%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%82-11-10926" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">20-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">20-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">GKToday (Hindi)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">फ्रीस्टाइल स्केटिंग में 11 गिनीज़ वर्ल्ड रिकॉर्ड्स बनाने वाली पहली भारतीय महिला कौन बनीं?</h3>
+              <p class="text-xs font-bold t-accent mb-1">GKToday (Hindi)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">फ्रीस्टाइल स्केटिंग में 11 गिनीज़ वर्ल्ड रिकॉर्ड्स बनाने वाली पहली भारतीय महिला कौन बनीं?</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=XEv8NjwJLm8" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">20-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">20-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ETV Andhra Pradesh (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">17 Year Old Janvi Jindal Wins 11 Guinness Records | Becomes Second Indian After Sachin Tendulkar</h3>
+              <p class="text-xs font-bold t-accent mb-1">ETV Andhra Pradesh (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">17 Year Old Janvi Jindal Wins 11 Guinness Records | Becomes Second Indian After Sachin Tendulkar</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://jagbani.punjabkesari.in/sports/news/chandigarh-s-talented-skater-janvi-jindal-1606503" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">19-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">19-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Jag Bani (Punjab Kesari)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਚੰਡੀਗੜ੍ਹ ਦੀ ਹੋਣਹਾਰ ਸਕੇਟਰ ਜਾਨਵੀ ਜਿੰਦਲ, 11 ਗਿਨੀਜ਼ ਵਰਲਡ ਰਿਕਾਰਡ ਬਣਾ ਰਚਿਆ ਇਤਿਹਾਸ</h3>
+              <p class="text-xs font-bold t-accent mb-1">Jag Bani (Punjab Kesari)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਚੰਡੀਗੜ੍ਹ ਦੀ ਹੋਣਹਾਰ ਸਕੇਟਰ ਜਾਨਵੀ ਜਿੰਦਲ, 11 ਗਿਨੀਜ਼ ਵਰਲਡ ਰਿਕਾਰਡ ਬਣਾ ਰਚਿਆ ਇਤਿਹਾਸ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.hindi.awazthevoice.in/youth-news/janvi-youngest-indian-to-hold-guinness-records-in-skating-74045.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">19-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">19-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Awaz The Voice (Hindi)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">जानवी स्केटिंग में 11 गिनीज रिकॉर्ड बनाने वाली सबसे कम उम्र की भारतीय</h3>
+              <p class="text-xs font-bold t-accent mb-1">Awaz The Voice (Hindi)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">जानवी स्केटिंग में 11 गिनीज रिकॉर्ड बनाने वाली सबसे कम उम्र की भारतीय</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://archive.thetatva.in/india/janvi-jindal-becomes-first-indian-woman-to-hold-the-most-guinness-world-records-10788942" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">19-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">19-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tatva</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal becomes first Indian woman to hold the most Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tatva</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal becomes first Indian woman to hold the most Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=PGcOnfzgWKk" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">19-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">19-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PTI News (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">वंडर गर्ल हैं जानवी जिंदल, बिना गुरू के फ्रीस्टाइल स्केटिंग सीखी, 11 विश्व रिकॉर्ड अपने नाम किए</h3>
+              <p class="text-xs font-bold t-accent mb-1">PTI News (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">वंडर गर्ल हैं जानवी जिंदल, बिना गुरू के फ्रीस्टाइल स्केटिंग सीखी, 11 विश्व रिकॉर्ड अपने नाम किए</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.tribuneindia.com/news/chandigarh/janvi-youngest-indian-to-hold-11-guinness-records-in-skating/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi youngest Indian to hold 11 Guinness records in skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi youngest Indian to hold 11 Guinness records in skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.aninews.in/news/business/chandigarh-university-honours-janvi-jindal-indias-youngest-female-sportsperson-with-11-guinness-world-records20251118102036/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ANI News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">ANI News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.thearabianstories.com/2025/11/18/skater-janvi-jindal-makes-history-becomes-youngest-first-female-indian-sportsperson-with-11-guinness-world-records/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Arabian Stories</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Skater Janvi Jindal makes history, becomes youngest, first female Indian sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Arabian Stories</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Skater Janvi Jindal makes history, becomes youngest, first female Indian sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.babushahi.com/view-news.php?id=213684&amp;headline=Chandigarh-University-Honours-Janvi-Jindal,-India%27s-Youngest-Female-Sportsperson-with-11-Guinness-World-Records" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Babushahi</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">Babushahi</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.aninews.in/news/sports/others/skater-janvi-jindal-makes-history-becomes-youngest-first-female-indian-sportsperson-with-11-guinness-world-records20251117231755/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ANI News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Skater Janvi Jindal makes history, becomes youngest, first female Indian sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">ANI News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Skater Janvi Jindal makes history, becomes youngest, first female Indian sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.tribuneindia.com/news/sports/skater-janvi-jindal-makes-history-becomes-youngest-first-female-indian-sportsperson-with-11-guinness-world-records/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Skater Janvi Jindal makes history, becomes youngest, first female Indian sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Skater Janvi Jindal makes history, becomes youngest, first female Indian sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.tribuneindia.com/news/business/chandigarh-university-honours-janvi-jindal-indias-youngest-female-sportsperson-with-11-guinness-world-records/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.ptinews.com/detail/business/Chandigarh-University-Honours-Janvi-Jindal-India-s-Youngest-Female-Sportsperson-with-11-Guinness-World-Records/3106044" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PTI News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">PTI News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://m.thewire.in/article/ptiprnews/chandigarh-university-honours-janvi-jindal-indias-youngest-female-sportsperson-with-11-guinness-world-records" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Wire</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Wire</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.prnewswire.com/in/news-releases/chandigarh-university-honours-janvi-jindal-indias-youngest-female-sportsperson-with-11-guinness-world-records-302617063.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PR Newswire India</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">PR Newswire India</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India&#x27;s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.punjabijagran.com/punjab/chandigarhmohali-mohali-news-young-age-big-feat-17-year-old-janvi-jindal-breaks-all-old-records-by-setting-11-guinness-records-in-skating-9550449.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Punjabi Jagran</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਛੋਟੀ ਉਮਰ ਵੱਡਾ ਕਾਰਨਾਮਾ, 17 ਸਾਲ ਦੀ ਜਾਨਵੀ ਜਿੰਦਲ ਨੇ ਸਕੇਟਿੰਗ &#x27;ਚ 11 ਗਿੰਨੀਜ਼ ਰਿਕਾਰਡ ਬਣਾ ਕੇ ਤੋੜੇ ਪੁਰਾਣੇ ਰਿਕਾਰਡ</h3>
+              <p class="text-xs font-bold t-accent mb-1">Punjabi Jagran</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਛੋਟੀ ਉਮਰ ਵੱਡਾ ਕਾਰਨਾਮਾ, 17 ਸਾਲ ਦੀ ਜਾਨਵੀ ਜਿੰਦਲ ਨੇ ਸਕੇਟਿੰਗ &#x27;ਚ 11 ਗਿੰਨੀਜ਼ ਰਿਕਾਰਡ ਬਣਾ ਕੇ ਤੋੜੇ ਪੁਰਾਣੇ ਰਿਕਾਰਡ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.babushahi.com/sports.php?id=213657" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Babushahi</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">MP Satnam Sandhu honours Chandigarh’s Janvi Jindal for creating history with 11 Guinness World Records in freestyle skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">Babushahi</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">MP Satnam Sandhu honours Chandigarh’s Janvi Jindal for creating history with 11 Guinness World Records in freestyle skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.cuchd.in/web-stories/guinness-world-record.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Chandigarh University</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Welcomes Skating Prodigy Janvi Jindal, the Youngest Indian to Attain 11 Guinness World Records!</h3>
+              <p class="text-xs font-bold t-accent mb-1">Chandigarh University</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Welcomes Skating Prodigy Janvi Jindal, the Youngest Indian to Attain 11 Guinness World Records!</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=2k9gkesyMD4" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">01-Aug-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">01-Aug-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Daily Post TV (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਪੈਰਾਂ &#x27;ਚ ਸਕੇਟਸ...ਦਿਲਾਂ &#x27;ਤੇ ਰਾਜ, Chandigarh ਦੀ Janvi Jindal ਨੇ ਰਚਿਆ ਇਤਿਹਾਸ | DailyPost TV</h3>
+              <p class="text-xs font-bold t-accent mb-1">Daily Post TV (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਪੈਰਾਂ &#x27;ਚ ਸਕੇਟਸ...ਦਿਲਾਂ &#x27;ਤੇ ਰਾਜ, Chandigarh ਦੀ Janvi Jindal ਨੇ ਰਚਿਆ ਇਤਿਹਾਸ | DailyPost TV</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=Q_x6gLnHp3E" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Chandigarh University (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">CU Chancellor &amp; MP Satnam Sandhu Honours India’s Youngest Guinness Record Holder, Janvi Jindal</h3>
+              <p class="text-xs font-bold t-accent mb-1">Chandigarh University (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">CU Chancellor &amp; MP Satnam Sandhu Honours India’s Youngest Guinness Record Holder, Janvi Jindal</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://navbharattimesprint.indiatimes.com/stories/2025/nov/november18/chandigarhs-janvi-jindal-creates-history-becomes-first-indian-woman-with-11-guinness-world-records/articleshow/125395833.cms" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Navbharat Times Sprint (NewsKosh)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">चंडीगढ़ की जानवी जिंदल ने बनाए 11 गिनीज़ वर्ल्ड रिकॉर्ड, पहली भारतीय महिला बनीं</h3>
+              <p class="text-xs font-bold t-accent mb-1">Navbharat Times Sprint (NewsKosh)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">चंडीगढ़ की जानवी जिंदल ने बनाए 11 गिनीज़ वर्ल्ड रिकॉर्ड, पहली भारतीय महिला बनीं</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=RIYHunYNF5w" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">19-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">19-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Inspiring Voice (YouTube)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">18-Year-Old Girl Breaks 6 Guinness World Records | Skater Janvi Jindal Inspirational Story</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Inspiring Voice (YouTube)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">18-Year-Old Girl Breaks 6 Guinness World Records | Skater Janvi Jindal Inspirational Story</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=dM1uWuXy4XI" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">27-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">27-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">DD News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Sports Time: Janvi Jindal (Freestyle Skater Player)</h3>
+              <p class="text-xs font-bold t-accent mb-1">DD News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Sports Time: Janvi Jindal (Freestyle Skater Player)</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://thelogicalindian.com/chandigarhs-self-taught-skater-janvi-jindal-sets-11-guinness-records-becomes-indias-no-1-female-record-holder/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">20-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">20-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Logical Indian</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh’s Self-Taught Skater Janvi Jindal Sets 11 Guinness Records, Becomes India’s No.1 Female Record Holder</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Logical Indian</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh’s Self-Taught Skater Janvi Jindal Sets 11 Guinness Records, Becomes India’s No.1 Female Record Holder</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.indiatoday.in/trending-news/story/17-year-old-chandigarh-girl-becomes-indias-top-female-guinness-record-holder-2821854-2025-11-18" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">India Today</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">17-year-old Chandigarh girl becomes India&#x27;s top female Guinness record holder</h3>
+              <p class="text-xs font-bold t-accent mb-1">India Today</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">17-year-old Chandigarh girl becomes India&#x27;s top female Guinness record holder</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.tribuneindia.com/news/chandigarh/chandigarh-skating-prodigy-janvi-jindal-becomes-youngest-indian-to-hold-11-guinness-world-records/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh skating prodigy Janvi Jindal becomes youngest Indian to hold 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh skating prodigy Janvi Jindal becomes youngest Indian to hold 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.thehindu.com/brandhub/pr-release/chandigarh-university-honours-janvi-jindal-indias-youngest-female-sportsperson-with-11-guinness-world-records/article70290530.ece" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Hindu</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh University Honours Janvi Jindal, India’s Youngest Female Sportsperson with 11 Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Hindu</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh University Honours Janvi Jindal, India’s Youngest Female Sportsperson with 11 Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://timesofindia.indiatimes.com/city/chandigarh/chds-janvi-jindal-secures-11-guinness-world-records-in-freestyle-skating/articleshow/125394796.cms" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">18-Nov-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">18-Nov-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Times of India</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">CHD&#x27;s Janvi Jindal secures 11 Guinness World Records in freestyle skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">Times of India</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">CHD&#x27;s Janvi Jindal secures 11 Guinness World Records in freestyle skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=GuvIdX_Rj7Q" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">29-Aug-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">29-Aug-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">News18</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Beyond The Boundary: Punjab In Sports|skating ਕਰਕੇ Jaanvi ਨੇ ਦਰਜ ਕਰਵਾਇਆGuinness World Records &#x27;ਚ ਨਾਂ</h3>
+              <p class="text-xs font-bold t-accent mb-1">News18</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Beyond The Boundary: Punjab In Sports|skating ਕਰਕੇ Jaanvi ਨੇ ਦਰਜ ਕਰਵਾਇਆGuinness World Records &#x27;ਚ ਨਾਂ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://jntubooks.in/atmanirbhar-spirit-on-wheels-chandigarhs-janvi-jindal-receives-dual-honours-on-independence-day" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">15-Aug-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">15-Aug-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">JNTU Books</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Atmanirbhar Spirit on Wheels: Chandigarh’s Janvi Jindal Receives Dual Honours on Independence Day</h3>
+              <p class="text-xs font-bold t-accent mb-1">JNTU Books</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Atmanirbhar Spirit on Wheels: Chandigarh’s Janvi Jindal Receives Dual Honours on Independence Day</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/live/m8sJbF02qgo?t=9590&amp;si=_CMW8NlfKjJvI4xJ" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">15-Aug-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">15-Aug-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PR, CHD Admn</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Getting State Award at 79th Independence Day Function at Chandigarh</h3>
+              <p class="text-xs font-bold t-accent mb-1">PR, CHD Admn</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Getting State Award at 79th Independence Day Function at Chandigarh</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://youtu.be/QQ8Zh3_3zeY?si=mk7LDm2Kp8HAZ4AU" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">04-Aug-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">04-Aug-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">CNN-News18</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Meet Janvi Jindal: Just 17 &amp; Already a World Record Holder | Youngest Guinness Achiever</h3>
+              <p class="text-xs font-bold t-accent mb-1">CNN-News18</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Meet Janvi Jindal: Just 17 &amp; Already a World Record Holder | Youngest Guinness Achiever</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://youtu.be/DlzEQa7pYR8?si=CUp8OLur28XbOGaG" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">31-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">31-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">BBC News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal ਨੇ freestyle skating ਵਿੱਚ ਕਿਹੜੇ ਪੰਜ ਰਿਕਾਰਡ ਬਣਾਏ</h3>
+              <p class="text-xs font-bold t-accent mb-1">BBC News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal ਨੇ freestyle skating ਵਿੱਚ ਕਿਹੜੇ ਪੰਜ ਰਿਕਾਰਡ ਬਣਾਏ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=6xa-meHg61k&amp;t=540s" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">26-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">26-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">DD News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">5 Guinness World Records at age of just 17</h3>
+              <p class="text-xs font-bold t-accent mb-1">DD News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">5 Guinness World Records at age of just 17</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.tribuneindia.com/news/chandigarh/guinness-glory-for-17-year-old-chandigarh-skater-janvi-jindal/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Guinness glory for 17-year-old Chandigarh skater Janvi Jindal - The Tribune</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Guinness glory for 17-year-old Chandigarh skater Janvi Jindal - The Tribune</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://x.com/ANI/status/1947695606878900570" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ANI</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal — Youngest Indian girl to hold five Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">ANI</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal — Youngest Indian girl to hold five Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://timesofindia.indiatimes.com/city/chandigarh/world-at-her-feet-ut-skater-spins-her-way-into-record-books/articleshow/122860894.cms" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Times of India</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">World at her feet: UT skater spins her way into record books</h3>
+              <p class="text-xs font-bold t-accent mb-1">Times of India</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">World at her feet: UT skater spins her way into record books</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.ndtv.com/video/17-year-old-becomes-youngest-indian-girl-to-hold-five-guinness-records-in-skating-970146" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">NDTV</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh News | 17-Year-Old Becomes Youngest Indian Girl To Hold Five Guinness Records In Skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">NDTV</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh News | 17-Year-Old Becomes Youngest Indian Girl To Hold Five Guinness Records In Skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://x.com/PTI_News/status/1947997216779751909" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PTI</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal — Youngest Indian girl to hold five Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">PTI</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal — Youngest Indian girl to hold five Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://x.com/ians_india/status/1947707051733618697" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">IANS</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal — Youngest girl in India to hold the maximum number of Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">IANS</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal — Youngest girl in India to hold the maximum number of Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=MNvw8sBV06c" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Unmute</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਬਿਨ੍ਹਾਂ ਕਿਸੇ Coaching ਤੋਂ ਕਿਵੇਂ ਬਣਾਇਆ ਜਾਨਵੀ ਨੇ Guinness Book Record? janvi jindal | janvi interview</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Unmute</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਬਿਨ੍ਹਾਂ ਕਿਸੇ Coaching ਤੋਂ ਕਿਵੇਂ ਬਣਾਇਆ ਜਾਨਵੀ ਨੇ Guinness Book Record? janvi jindal | janvi interview</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.gnttv.com/sports/story/chandigarh-janvi-jindal-becomes-youngest-indian-girl-to-hold-five-guinness-world-records-in-freestyle-skating-1250415-2025-07-25" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Good News Today (GNT TV)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">World Record in Skating: उम्र सिर्फ 17 साल... और फ्रीस्टाइल स्केटिंग में बनाए 5 गिनीज वर्ल्ड रिकॉर्ड</h3>
+              <p class="text-xs font-bold t-accent mb-1">Good News Today (GNT TV)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">World Record in Skating: उम्र सिर्फ 17 साल... और फ्रीस्टाइल स्केटिंग में बनाए 5 गिनीज वर्ल्ड रिकॉर्ड</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=RrFm0O5e1BQ" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh’s Janvi Jindal brought pride to her city by setting a world record in inline skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh’s Janvi Jindal brought pride to her city by setting a world record in inline skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://hindi.oneindia.com/motivational-stories/janvi-jindal-creates-5-guinness-world-records-in-skating-from-india-at-17-1345369.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Oneindia Hindi</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">जानवी जिंदल की सक्सेस स्टोरी: स्केटिंग में एक साथ बनाए 5 गिनीज रिकॉर्ड, कौन है यह पहली भारतीय महिला एथलीट?</h3>
+              <p class="text-xs font-bold t-accent mb-1">Oneindia Hindi</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">जानवी जिंदल की सक्सेस स्टोरी: स्केटिंग में एक साथ बनाए 5 गिनीज रिकॉर्ड, कौन है यह पहली भारतीय महिला एथलीट?</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://network10.in/State/Chandigarh-teen-becomes-youngest-Indian-girl-to-hold-five-Guinness-Records-in-skating" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Network 10</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh teen becomes youngest Indian girl to hold five Guinness Records in skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">Network 10</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh teen becomes youngest Indian girl to hold five Guinness Records in skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://english.newsnationtv.com/national/general-news/janvi-jindal-becomes-the-youngest-indian-girl-to-hold-five-guinness-world-records-in-freestyle-skating20250723012357" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">News Nation English</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal becomes the youngest Indian girl to hold five Guinness World Records in freestyle skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">News Nation English</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal becomes the youngest Indian girl to hold five Guinness World Records in freestyle skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.nirpakhpost.com/national/chandigarh-skating-girl-janavi-jindal-created-history-5-guinea-record/article-37029" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Nirpakh Post</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਚੰਡੀਗੜ੍ਹ ਦੀ ਸਕੇਟਿੰਗ ਗਰਲ ਜਾਨਵੀ ਜਿੰਦਲ ਨੇ ਰਚਿਆ ਇਤਿਹਾਸ, ਬਣਾਏ 5 ਗਿਨੀਜ਼ ਰਿਕਾਰਡ</h3>
+              <p class="text-xs font-bold t-accent mb-1">Nirpakh Post</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਚੰਡੀਗੜ੍ਹ ਦੀ ਸਕੇਟਿੰਗ ਗਰਲ ਜਾਨਵੀ ਜਿੰਦਲ ਨੇ ਰਚਿਆ ਇਤਿਹਾਸ, ਬਣਾਏ 5 ਗਿਨੀਜ਼ ਰਿਕਾਰਡ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.amarujala.com/chandigarh/janvi-jindal-made-five-guinness-world-records-in-freestyle-skating-2025-07-22" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Amar Ujala</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">चंडीगढ़ की बेटी का कमाल: जाह्नवी ने स्केटिंग में पांच गिनीज बुक ऑफ वर्ल्ड रिकॉर्ड बनाए... ऐसे पाई उपलब्धि</h3>
+              <p class="text-xs font-bold t-accent mb-1">Amar Ujala</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">चंडीगढ़ की बेटी का कमाल: जाह्नवी ने स्केटिंग में पांच गिनीज बुक ऑफ वर्ल्ड रिकॉर्ड बनाए... ऐसे पाई उपलब्धि</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=wZDWDLSsfuw" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ETV Andhra Pradesh</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">స్కేటింగ్‍లో మెరిసిన జాన్వీ జిందాల్‍ | Janvi Jindal Gets 5</h3>
+              <p class="text-xs font-bold t-accent mb-1">ETV Andhra Pradesh</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">స్కేటింగ్‍లో మెరిసిన జాన్వీ జిందాల్‍ | Janvi Jindal Gets 5</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://indianexpress.com/article/cities/chandigarh/making-five-successful-guinness-world-record-a-special-feeling-janvi-jindal-10143985/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Indian Express</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Making five successful Guinness World Records is a special feeling: Janvi Jindal</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Indian Express</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Making five successful Guinness World Records is a special feeling: Janvi Jindal</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.aninews.in/news/national/general-news/janvi-jindal-becomes-the-youngest-indian-girl-to-hold-five-guinness-world-records-in-freestyle-skating20250723012357" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ANI News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal becomes the youngest Indian girl to hold five Guinness World Records in freestyle skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">ANI News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal becomes the youngest Indian girl to hold five Guinness World Records in freestyle skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=AA2CQb8Ep34" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Dainik Savera</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਚੰਡੀਗੜ੍ਹ ਦੀ Janvi Jindal ਨੇ Guinness World Records &#x27;ਚ ਆਪਣਾ ਨਾਮ ਕਰਵਾਇਆ ਦਰਜ</h3>
+              <p class="text-xs font-bold t-accent mb-1">Dainik Savera</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਚੰਡੀਗੜ੍ਹ ਦੀ Janvi Jindal ਨੇ Guinness World Records &#x27;ਚ ਆਪਣਾ ਨਾਮ ਕਰਵਾਇਆ ਦਰਜ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=uQgHIk1wf3U" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Good News Today (GNT TV)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh की बेटी Janvi Jindal ने यूट्यूब से सीखा Skating, अब बनाए 5 Guinness World Record</h3>
+              <p class="text-xs font-bold t-accent mb-1">Good News Today (GNT TV)</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh की बेटी Janvi Jindal ने यूट्यूब से सीखा Skating, अब बनाए 5 Guinness World Record</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.etvbharat.com/en/!state/chandigarhs-janvi-jindal-becomes-youngest-indian-girl-to-hold-5-guinness-skating-titles-enn25072302287" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ETV Bharat</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh&#x27;s Janvi Jindal Becomes Youngest Indian Girl To Hold 5 Guinness Skating Titles</h3>
+              <p class="text-xs font-bold t-accent mb-1">ETV Bharat</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh&#x27;s Janvi Jindal Becomes Youngest Indian Girl To Hold 5 Guinness Skating Titles</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://timetv.news/17-year-old-janvi-jindal-creates-history-by-setting-five-guinness-world-records-in-freestyle-skating/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">TimeTV News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Latest Punjabi News | Janvi Jindal - TimeTv</h3>
+              <p class="text-xs font-bold t-accent mb-1">TimeTV News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Latest Punjabi News | Janvi Jindal - TimeTv</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=yN8qS-yu9i4" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Savera Times</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">17-year-old Janvi Jindal becomes youngest girl with five Guinness world records in freestyle skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Savera Times</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">17-year-old Janvi Jindal becomes youngest girl with five Guinness world records in freestyle skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.mid-day.com/sports/other-sports/article/17-year-old-janvi-jindal-scripts-history-for-holding-five-guinness-world-records-in-freestyle-skating-23586070" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Mid-day</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal becomes the youngest Indian girl to hold five Guinness World Records in freestyle skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">Mid-day</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal becomes the youngest Indian girl to hold five Guinness World Records in freestyle skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://english.mathrubhumi.com/news/india/17-year-old-girl-uses-youtube-to-break-5-guinness-world-records-watch-ufukmm76" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Mathrubhumi English</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">17-year-old girl uses YouTube to break 5 Guinness World Records | WATCH</h3>
+              <p class="text-xs font-bold t-accent mb-1">Mathrubhumi English</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">17-year-old girl uses YouTube to break 5 Guinness World Records | WATCH</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/watch?v=ucOHwDgMZrc" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Mumbai Samachar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Father-Daughter Duo Skates to Guinness: The Janvi Jindal Story | Mumbai Samachar</h3>
+              <p class="text-xs font-bold t-accent mb-1">Mumbai Samachar</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Father-Daughter Duo Skates to Guinness: The Janvi Jindal Story | Mumbai Samachar</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.youtube.com/shorts/mYFQWKAHVOI" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="video">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-red-500/20 text-red-300 border-red-500/30">Video / TV</span>
-                <span class="text-[11px] font-mono text-slate-400">23-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill-2">Video / TV</span>
+                <span class="text-[11px] font-mono t-muted">23-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Khalas TV</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">17 ਸਾਲ ਦੀ Janvi ਨੇ ਬਣਾਏ 5 Guinness World Records #JanviJindal #GuinnessWorldRecord #skating</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Khalas TV</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">17 ਸਾਲ ਦੀ Janvi ਨੇ ਬਣਾਏ 5 Guinness World Records #JanviJindal #GuinnessWorldRecord #skating</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Watch Video &nearr;</span>
+            <span class="text-xs font-bold t-accent">Watch Video &nearr;</span>
           </a>
         
 
           <a href="https://www.rozanaspokesman.com/news/chandigarh/220725/janvi-jindal-skater-from-chandigarh-latest-news.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">22-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">22-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Rozana Spokesman</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Janvi Jindal Becomes Youngest Girl in India to Hold Maximum Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">Rozana Spokesman</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Janvi Jindal Becomes Youngest Girl in India to Hold Maximum Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://odishatv.in/news/sports/chandigarh-s-janvi-jindal-creates-history-becomes-youngest-girl-with-5-guinness-records-at-age-17-268263" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">22-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">22-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Odisha TV</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh’s Janvi Jindal creates history, becomes youngest girl with 5 Guinness records at age 17</h3>
+              <p class="text-xs font-bold t-accent mb-1">Odisha TV</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh’s Janvi Jindal creates history, becomes youngest girl with 5 Guinness records at age 17</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.republicworld.com/india/chandigarh-teen-becomes-youngest-indian-girl-with-five-guinness-world-records" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">22-Jul-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">22-Jul-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Republic World</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Teen Becomes Youngest Indian Girl With Five Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">Republic World</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Chandigarh Teen Becomes Youngest Indian Girl With Five Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.etvbharat.com/hi/!bharat/chandigarh-skating-girl-janvi-jindal-learned-skating-by-watching-youtube-does-bhangra-wearing-skates-now-in-guinness-world-records-hindi-news-hrn25040503603" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">06-Apr-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">06-Apr-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">ETV Bharat</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">चंडीगढ़ की स्केटिंग गर्ल भांगड़ा ऑन SKATES कर मचा रही धमाल, Youtube से सीखकर वर्ल्ड रिकॉर्ड बना चुकी बेमिसाल - CHANDIGARH SKATING GIRL JANVI</h3>
+              <p class="text-xs font-bold t-accent mb-1">ETV Bharat</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">चंडीगढ़ की स्केटिंग गर्ल भांगड़ा ऑन SKATES कर मचा रही धमाल, Youtube से सीखकर वर्ल्ड रिकॉर्ड बना चुकी बेमिसाल - CHANDIGARH SKATING GIRL JANVI</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://theunmute.com/janvi-jindals-inspiring-journey-from-financial-struggles-to-guinness-world-records/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">30-Jan-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">30-Jan-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Unmute</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਜਾਨਵੀ ਜਿੰਦਲ ਦਾ ਵਿੱਤੀ ਸੰਘਰਸ਼ ਤੋਂ ਗਿਨੀਜ਼ ਵਰਲਡ ਰਿਕਾਰਡ ਤੱਕ ਦਾ ਪ੍ਰੇਰਨਾਦਾਇਕ ਸਫ਼ਰ</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Unmute</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਜਾਨਵੀ ਜਿੰਦਲ ਦਾ ਵਿੱਤੀ ਸੰਘਰਸ਼ ਤੋਂ ਗਿਨੀਜ਼ ਵਰਲਡ ਰਿਕਾਰਡ ਤੱਕ ਦਾ ਪ੍ਰੇਰਨਾਦਾਇਕ ਸਫ਼ਰ</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.tribuneindia.com/news/chandigarh/local-skater-janvi-spins-her-way-to-guinness-world-records/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Jan-25</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Jan-25</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Local skater Janvi spins her way to Guinness World Records</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Tribune</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Local skater Janvi spins her way to Guinness World Records</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-08-15</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-08-15</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Chandigarh Times (TOI)</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Chandigarh Times (TOI)</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; English</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; English</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-08-15</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-08-15</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-28</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-28</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Navbharat Times</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Navbharat Times</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-24</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-24</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Chandigarh Tribune</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Chandigarh Tribune</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; English</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; English</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-23</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-23</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Amar Ujala</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Amar Ujala</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-23</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-23</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Chandigarh Kesari</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Chandigarh Kesari</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-23</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-23</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">The Times of India</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">The Times of India</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; English</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; English</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-23</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-23</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-23</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-23</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-07-23</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-07-23</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">The Indian Express</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
+              <p class="text-xs font-bold t-heading mb-1">The Indian Express</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Chandigarh Municipal Corporation &amp; Independence Day Commendation Honors</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; English</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; English</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-01-24</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-01-24</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Amar Ujala</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
+              <p class="text-xs font-bold t-heading mb-1">Amar Ujala</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-01-24</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-01-24</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Chandigarh Kesari</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
+              <p class="text-xs font-bold t-heading mb-1">Chandigarh Kesari</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-01-24</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-01-24</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2025-01-24</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2025-01-24</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Jagran</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Jagran</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">2nd Chandigarh State Award (Sports) - Youngest 2-Time State Awardee</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
           </div>
 
           <!-- Year-to-Year Navigation -->
-          <div class="pt-8 border-t border-white/[0.08] flex items-center justify-between">
-            <a href="../2024/" class="px-4 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-xs font-bold text-slate-200 touch-target inline-flex items-center">&larr; 2024</a>
-            <a href="../" class="text-xs font-bold text-slate-400 hover:text-amber-300">All Years</a>
-            <a href="../2026/" class="px-4 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-xs font-bold text-slate-200 touch-target inline-flex items-center">2026 &rarr;</a>
+          <div class="pt-8 border-t t-border flex items-center justify-between">
+            <a href="../2024/" class="t-btn-secondary px-4 py-2.5 rounded-xl text-xs font-bold touch-target inline-flex items-center">&larr; 2024</a>
+            <a href="../" class="text-xs font-bold t-accent hover:underline">All Years</a>
+            <a href="../2026/" class="t-btn-secondary px-4 py-2.5 rounded-xl text-xs font-bold touch-target inline-flex items-center">2026 &rarr;</a>
           </div>
         </section>
       </main>
@@ -1497,8 +1549,8 @@
             tabs.forEach(t => {
               const match = t.getAttribute('data-tab') === tabName;
               t.className = match
-                ? 'yr-tab px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 touch-target'
-                : 'yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target';
+                ? 'yr-tab t-tab-active px-4 py-2.5 rounded-xl text-xs touch-target'
+                : 'yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target';
             });
             cards.forEach(c => {
               const mt = c.getAttribute('data-mtype');
@@ -1511,99 +1563,114 @@
         })();
       </script>
     
-  <!-- Elegant Footer -->
-  <footer class="mt-20 border-t border-white/[0.08] bg-[#040508] text-slate-400">
+  <!-- Elegant Light Footer -->
+  <footer class="mt-20 t-footer t-muted">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b t-border">
         
         <div class="lg:col-span-4 space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-300 to-amber-600 flex items-center justify-center font-display font-black text-slate-950 text-sm">JJ</div>
+            <div class="w-9 h-9 rounded-xl t-btn-primary flex items-center justify-center font-display font-black text-sm">JJ</div>
             <div>
-              <span class="font-display font-bold text-white text-base block">JANVI JINDAL</span>
-              <span class="text-[11px] text-amber-400/90 font-semibold uppercase tracking-wider">Chandigarh, India</span>
+              <span class="font-display font-bold t-heading text-base block">JANVI JINDAL</span>
+              <span class="text-[11px] t-accent font-bold uppercase tracking-wider">Chandigarh, India</span>
             </div>
           </div>
-          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+          <p class="text-xs sm:text-sm t-body leading-relaxed max-w-sm">
             Indian Freestyle Skater, 11× Guinness World Record holder, 8× India Book of Records holder, National Champion, and youngest 2× Chandigarh State &amp; Municipal Corporation Awardee.
           </p>
-          <p class="text-xs text-amber-300/90 font-medium italic">
+          <p class="text-xs t-accent font-semibold italic">
             “म्हारी छोरियाँ छोरों से कम हैं के”
           </p>
           <div class="flex items-center gap-2.5 pt-1">
             <a href="https://www.instagram.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-amber-400/20 border border-white/10 hover:border-amber-400/40 flex items-center justify-center text-slate-300 hover:text-amber-300 transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             </a>
             <a href="https://www.youtube.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-red-500/20 border border-white/10 hover:border-red-500/40 flex items-center justify-center text-slate-300 hover:text-red-300 transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             </a>
             <a href="https://www.facebook.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-blue-500/20 border border-white/10 hover:border-blue-500/40 flex items-center justify-center text-slate-300 hover:text-blue-300 transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
             <a href="https://www.x.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-white/15 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
           </div>
         </div>
 
         <div class="lg:col-span-2 space-y-3">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Journey</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="../../about-me/" class="hover:text-amber-300 transition-colors">About &amp; Story</a></li>
-            <li><a href="../../records/" class="hover:text-amber-300 transition-colors">Hall of Records</a></li>
-            <li><a href="../../gallery/" class="hover:text-amber-300 transition-colors">Photo Gallery</a></li>
+          <h4 class="text-xs font-bold uppercase tracking-widest t-heading">Journey</h4>
+          <ul class="space-y-2.5 text-sm t-body">
+            <li><a href="../../about-me/" class="hover:underline">About &amp; Story</a></li>
+            <li><a href="../../records/" class="hover:underline">Hall of Records</a></li>
+            <li><a href="../../gallery/" class="hover:underline">Photo Gallery</a></li>
           </ul>
         </div>
 
         <div class="lg:col-span-3 space-y-3">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white">India Skating &amp; Culture</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="../../bhangra-yoga/" class="hover:text-amber-300 transition-colors">Bhangra on Skates</a></li>
-            <li><a href="../../bhangra-yoga/#yoga" class="hover:text-amber-300 transition-colors">Yoga on Skates</a></li>
-            <li><a href="../../academy/" class="hover:text-amber-300 transition-colors">Skating Guide &amp; Gear (India)</a></li>
-            <li><a href="../../academy/#rules" class="hover:text-amber-300 transition-colors">RSFI Slalom Rules &amp; FAQs</a></li>
+          <h4 class="text-xs font-bold uppercase tracking-widest t-heading">Skating, Yoga &amp; Bhangra</h4>
+          <ul class="space-y-2.5 text-sm t-body">
+            <li><a href="../../bhangra-yoga/#bhangra" class="hover:underline">Bhangra on Skates &amp; FAQs</a></li>
+            <li><a href="../../bhangra-yoga/#yoga" class="hover:underline">Yoga on Skates &amp; FAQs</a></li>
+            <li><a href="../../academy/" class="hover:underline">Inline Skating Guide &amp; FAQs</a></li>
+            <li><a href="../../academy/#skateparks" class="hover:underline">Skateparks of India</a></li>
           </ul>
         </div>
 
         <div class="lg:col-span-3 space-y-3">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Media &amp; Representation</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="../../media/" class="hover:text-amber-300 transition-colors">Media Archive (2018–2026)</a></li>
-            <li><a href="../../media/2025/" class="hover:text-amber-300 transition-colors">2025 Historic Coverage</a></li>
-            <li><a href="../../press-kit/" class="hover:text-amber-300 transition-colors">Official Press Kit</a></li>
-            <li><a href="../../contact-me/" class="hover:text-amber-300 transition-colors">Contact &amp; Inquiries</a></li>
+          <h4 class="text-xs font-bold uppercase tracking-widest t-heading">Media &amp; Representation</h4>
+          <ul class="space-y-2.5 text-sm t-body">
+            <li><a href="../../media/" class="hover:underline">Media Archive (2018–2026)</a></li>
+            <li><a href="../../media/2025/" class="hover:underline">2025 Historic Coverage</a></li>
+            <li><a href="../../press-kit/" class="hover:underline">Official Press Kit</a></li>
+            <li><a href="../../contact-me/" class="hover:underline">Contact &amp; Inquiries</a></li>
           </ul>
         </div>
 
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs t-muted">
         <p>&copy; 2026 Janvi Jindal. All rights reserved. Official website of Janvi Jindal, Chandigarh, India.</p>
-        <p>Official Handle: <span class="text-slate-300 font-semibold">@skaterjanvi</span></p>
+        <p>Official Handle: <span class="t-heading font-semibold">@skaterjanvi</span></p>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal (for Gallery & Press Photos) -->
-  <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-black/90 p-4 sm:p-8 flex items-center justify-center">
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-black/85 p-4 sm:p-8 flex items-center justify-center">
     <button id="lightbox-close" aria-label="Close Preview"
-      class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center transition-colors">
+      class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl flex items-center justify-center transition-colors">
       ✕
     </button>
     <div class="max-w-5xl w-full flex flex-col items-center gap-4">
-      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl border border-white/15 shadow-2xl object-contain">
-      <p id="lightbox-caption" class="text-sm sm:text-base text-slate-200 text-center max-w-2xl font-medium"></p>
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl border border-white/20 shadow-2xl object-contain">
+      <p id="lightbox-caption" class="text-sm sm:text-base text-white text-center max-w-2xl font-medium"></p>
     </div>
   </div>
 
-  <!-- Core UI Interactivity -->
+  <!-- Core UI Interactivity + 5-Theme Live Switcher -->
   <script>
     (function() {
-      // Mobile Drawer Toggle
+      // 1. 5-Theme Preview Switcher (persists across every page!)
+      const themeBtns = document.querySelectorAll('[data-set-theme]');
+      function applyTheme(themeId) {
+        document.documentElement.setAttribute('data-theme', themeId);
+        try { localStorage.setItem('jj_preview_theme', themeId); } catch(e) {}
+        themeBtns.forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-set-theme') === themeId);
+        });
+      }
+      const currentTheme = document.documentElement.getAttribute('data-theme') || 'ivory-gold';
+      applyTheme(currentTheme);
+      themeBtns.forEach(b => {
+        b.addEventListener('click', () => applyTheme(b.getAttribute('data-set-theme')));
+      });
+
+      // 2. Mobile Drawer Toggle
       const btn = document.getElementById('mobile-nav-btn');
       const drawer = document.getElementById('mobile-nav-drawer');
       const openIco = document.getElementById('nav-icon-open');
@@ -1619,7 +1686,7 @@
         });
       }
 
-      // Smooth Scroll Reveal
+      // 3. Smooth Scroll Reveal
       const reveals = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((entries) => {
@@ -1629,13 +1696,13 @@
               io.unobserve(e.target);
             }
           });
-        }, { threshold: 0.08 });
+        }, { threshold: 0.06 });
         reveals.forEach(el => io.observe(el));
       } else {
         reveals.forEach(el => el.classList.add('visible'));
       }
 
-      // Global Lightbox Trigger
+      // 4. Global Lightbox Trigger
       const lb = document.getElementById('lightbox-modal');
       const lbImg = document.getElementById('lightbox-img');
       const lbCap = document.getElementById('lightbox-caption');

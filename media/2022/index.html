@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="ivory-gold">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -9,6 +9,16 @@
   <!-- STAGING PROTECTION: Flip to 'index, follow' on final launch to www.janvijindal.in -->
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://www.janvijindal.in/media/2022/">
+
+  <!-- Instant theme restore (zero flash on page switch) -->
+  <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('jj_preview_theme');
+        if (saved) document.documentElement.setAttribute('data-theme', saved);
+      } catch(e) {}
+    })();
+  </script>
 
   <!-- Open Graph & Social Previews -->
   <meta property="og:type" content="website">
@@ -60,35 +70,66 @@
 }
 </script>
 </head>
-<body class="antialiased selection:bg-amber-400/30 selection:text-amber-100">
+<body class="antialiased">
 
-  <!-- Elegant Sticky Navigation -->
-  <nav class="sticky top-0 z-50 bg-[#06070B]/85 backdrop-blur-2xl border-b border-white/[0.08]">
+  <!-- TEST-SITE 5-THEME COLOUR SELECTOR BAR (For Janvi's Live Preview) -->
+  <div class="theme-preview-bar py-2 px-3 sm:px-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-3">
+      <span class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider t-muted shrink-0">
+        <span>Preview Theme:</span>
+      </span>
+      <div class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar w-full md:w-auto md:justify-end py-0.5" role="group" aria-label="Choose Colour Theme">
+        <button type="button" class="theme-pill-btn" data-set-theme="ivory-gold">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #FAF8F4 45%, #C88A1E 55%);"></span>
+          <span>1. Ivory &amp; Gold</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="apple-snow">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #FFFFFF 45%, #0066CC 55%);"></span>
+          <span>2. Apple Snow</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="blush-rose">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #FDF8F7 45%, #B24C63 55%);"></span>
+          <span>3. Blush &amp; Rose</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="sage-cream">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #F6F9F6 45%, #1A6B4E 55%);"></span>
+          <span>4. Sage &amp; Emerald</span>
+        </button>
+        <button type="button" class="theme-pill-btn" data-set-theme="indigo-marigold">
+          <span class="w-3 h-3 rounded-full border border-black/15 shrink-0" style="background: linear-gradient(135deg, #F7F8FC 45%, #C96A0A 55%);"></span>
+          <span>5. Indigo &amp; Marigold</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Light Editorial Navigation -->
+  <nav class="sticky top-0 z-50 t-nav">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
       
       <!-- Brand Identity -->
       <a href="../../" class="flex items-center gap-3 group shrink-0">
-        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 flex items-center justify-center font-display font-black text-slate-950 text-base shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+        <div class="w-10 h-10 rounded-2xl t-btn-primary flex items-center justify-center font-display font-black text-base group-hover:scale-105 transition-transform">
           JJ
         </div>
         <div class="leading-tight">
-          <span class="font-display font-bold text-base sm:text-lg text-white tracking-tight block group-hover:text-amber-300 transition-colors">JANVI JINDAL</span>
-          <span class="text-[10px] sm:text-[11px] font-semibold text-amber-400/90 tracking-widest uppercase block">11× Guinness World Records</span>
+          <span class="font-display font-bold text-base sm:text-lg t-heading tracking-tight block">JANVI JINDAL</span>
+          <span class="text-[10px] sm:text-[11px] font-bold t-accent tracking-widest uppercase block">11× Guinness World Records</span>
         </div>
       </a>
 
       <!-- Desktop Menu -->
       <div class="hidden xl:flex items-center gap-6 text-[13.5px]">
-        <a href="../../" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Home</a><a href="../../about-me/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">About</a><a href="../../records/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Records</a><a href="../../bhangra-yoga/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Bhangra & Yoga</a><a href="../../academy/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Skating Guide</a><a href="../../media/" class="text-amber-300 font-semibold transition-colors whitespace-nowrap">Media</a><a href="../../gallery/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Gallery</a><a href="../../press-kit/" class="text-slate-300 hover:text-white font-medium transition-colors whitespace-nowrap">Press Kit</a>
+        <a href="../../" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Home</a><a href="../../about-me/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">About</a><a href="../../records/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Records</a><a href="../../bhangra-yoga/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Bhangra & Yoga</a><a href="../../academy/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Skating & Parks</a><a href="../../media/" class="t-accent font-bold transition-colors whitespace-nowrap">Media</a><a href="../../gallery/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Gallery</a><a href="../../press-kit/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Press Kit</a>
       </div>
 
       <!-- Desktop CTA + Mobile Trigger -->
       <div class="flex items-center gap-2.5">
-        <a href="../../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl gold-btn font-display font-bold text-xs uppercase tracking-wider touch-target">
+        <a href="../../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl t-btn-primary font-display font-bold text-xs uppercase tracking-wider touch-target">
           Contact
         </a>
         <button id="mobile-nav-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
-          class="xl:hidden w-11 h-11 rounded-xl bg-white/[0.05] hover:bg-white/[0.1] border border-white/10 text-slate-200 flex items-center justify-center transition-colors">
+          class="xl:hidden w-11 h-11 rounded-xl t-btn-secondary flex items-center justify-center">
           <svg id="nav-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
           </svg>
@@ -100,22 +141,33 @@
     </div>
 
     <!-- Mobile & Tablet Slide Drawer -->
-    <div id="mobile-nav-drawer" class="hidden xl:hidden bg-[#0A0C12]/98 backdrop-blur-2xl border-b border-white/10 px-4 pt-3 pb-6 space-y-1.5 shadow-2xl">
-      <a href="../../" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a><a href="../../about-me/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About</a><a href="../../records/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Records</a><a href="../../bhangra-yoga/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Bhangra & Yoga</a><a href="../../academy/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Skating Guide</a><a href="../../media/" class="text-amber-300 bg-amber-400/10 border border-amber-400/25 font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">Media</a><a href="../../gallery/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a><a href="../../press-kit/" class="text-slate-200 hover:bg-white/[0.05] font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a><a href="../../contact-me/" class="gold-btn block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact &amp; Inquiries</a>
+    <div id="mobile-nav-drawer" class="hidden xl:hidden px-4 pt-3 pb-6 space-y-1.5 shadow-xl border-b t-border" style="background-color: var(--card);">
+      <a href="../../" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a><a href="../../about-me/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About</a><a href="../../records/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Records</a><a href="../../bhangra-yoga/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Bhangra & Yoga</a><a href="../../academy/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Skating & Parks</a><a href="../../media/" class="t-pill font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">Media</a><a href="../../gallery/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a><a href="../../press-kit/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a><a href="../../contact-me/" class="t-btn-primary block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact &amp; Inquiries</a>
     </div>
   </nav>
 
-      <header class="pt-10 sm:pt-16 pb-12 border-b border-white/[0.08]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <a href="../" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300 hover:text-amber-200">
-            &larr; All Media Years (2018–2026)
-          </a>
-          <h1 class="text-3xl sm:text-5xl font-serif-display font-bold text-white leading-tight">
-            2022 — Advanced Learning
-          </h1>
-          <div class="max-w-4xl space-y-4 pt-2">
-            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">2022 marked a major technical shift in my skating journey as I moved my full focus from Roller Freestyle (skatepark jumps and ramps) to <strong class="text-white">Inline Freestyle Slalom</strong>—a highly technical discipline where skaters execute intricate footwork, spins, and balance moves through three parallel lines of cones set at different spacings.</p>
-<p class="text-sm sm:text-base text-slate-300 leading-relaxed">Although I had started learning slalom earlier, 2022 was all about drilling tough, advanced tricks and sharpening control. That dedication showed on the competition floor with <strong class="text-white">National Silver</strong> at the 1st India Skate Roller Games in Mohali and <strong class="text-white">National Bronze</strong> at the 60th Nationals in Bengaluru, alongside being chosen as one of six children across India for <strong class="text-white">Cartoon Network&#x27;s <em>Redrawing India</strong></em> campaign.</p>
+      <header class="pt-10 sm:pt-16 pb-12 border-b t-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-8 space-y-5">
+              <a href="../" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider t-accent hover:underline">
+                &larr; All Media Years (2018–2026)
+              </a>
+              <h1 class="text-3xl sm:text-5xl font-serif-display font-bold t-heading leading-tight">
+                2022 — Advanced Learning
+              </h1>
+              <div class="space-y-4 pt-1">
+                <p class="text-sm sm:text-base t-body leading-relaxed">2022 marked a major technical shift in my skating journey as I moved my full focus from Roller Freestyle (skatepark jumps and ramps) to <strong class="t-heading">Inline Freestyle Slalom</strong>—a highly technical discipline where skaters execute intricate footwork, spins, and balance moves through three parallel lines of cones set at different spacings.</p>
+<p class="text-sm sm:text-base t-body leading-relaxed">Although I had started learning slalom earlier, 2022 was all about drilling tough, advanced tricks and sharpening control. That dedication showed on the competition floor with <strong class="t-heading">National Silver</strong> at the 1st India Skate Roller Games in Mohali and <strong class="t-heading">National Bronze</strong> at the 60th Nationals in Bengaluru, alongside being chosen as one of six children across India for <strong class="t-heading">Cartoon Network&#x27;s <em>Redrawing India</strong></em> campaign.</p>
+              </div>
+            </div>
+            <div class="lg:col-span-4 flex justify-center lg:justify-end">
+              <div class="t-card rounded-3xl p-2.5 w-60 sm:w-64">
+                <div class="rounded-2xl overflow-hidden aspect-square">
+                  <img src="../../assets/media_gifs/media_2022.gif" alt="2022 Media Highlight" class="w-full h-full object-cover">
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </header>
@@ -124,226 +176,226 @@
         
 
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <!-- Instant Category Tabs (Zero Page Reloads) -->
-          <div class="flex flex-wrap items-center gap-2 border-b border-white/[0.08] pb-4">
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 touch-target" data-tab="all">All (15)</button>
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target" data-tab="online">Online News (9)</button>
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target" data-tab="video">Video &amp; TV (0)</button>
-            <button type="button" class="yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target" data-tab="print">Print Press (6)</button>
+          <!-- Clean Category Tabs (Zero Numeric Counts) -->
+          <div class="flex flex-wrap items-center gap-2 border-b t-border pb-4">
+            <button type="button" class="yr-tab t-tab-active px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="all">All Coverage</button>
+            <button type="button" class="yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="online">Online News</button>
+            <button type="button" class="yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="video">Video &amp; TV</button>
+            <button type="button" class="yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target" data-tab="print">Print Press</button>
           </div>
 
           <div id="yr-media-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             
           <a href="https://www.ptcnews.tv/sports/skater-janvi-wins-bronze-at-national-roller-skating-championship-715305" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Dec-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Dec-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PTC News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Skater Janvi wins bronze at National Roller Skating Championship</h3>
+              <p class="text-xs font-bold t-accent mb-1">PTC News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Skater Janvi wins bronze at National Roller Skating Championship</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.ptcnews.tv/news-in-punjabi/skater-janvi-won-bronze-at-60th-national-roller-skating-championship-715304" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">24-Dec-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">24-Dec-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">PTC News</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">ਸਕੇਟਿੰਗ ਚੈਂਪੀਅਨਸ਼ਿਪ &#x27;ਚ ਸਕੇਟਰ ਜਾਹਨਵੀ ਨੇ ਭੰਗੜਾ ਪਾ ਜਿੱਤਿਆ ਕਾਂਸੀ ਦਾ ਤਗਮਾ (Won Bronze at 60th National Roller Skating Championship)</h3>
+              <p class="text-xs font-bold t-accent mb-1">PTC News</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">ਸਕੇਟਿੰਗ ਚੈਂਪੀਅਨਸ਼ਿਪ &#x27;ਚ ਸਕੇਟਰ ਜਾਹਨਵੀ ਨੇ ਭੰਗੜਾ ਪਾ ਜਿੱਤਿਆ ਕਾਂਸੀ ਦਾ ਤਗਮਾ (Won Bronze at 60th National Roller Skating Championship)</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://themileage.in/cartoon-networks-redrawing-india-initiative/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">21-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">21-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">The Mileage</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Cartoon Network’s ‘Redrawing India’ Initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">The Mileage</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Cartoon Network’s ‘Redrawing India’ Initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://bestmediainfo.com/2022/06/cartoon-network-aims-to-inspire-young-minds-with-redrawing-india-initiative" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Best Media Info</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">inspire young minds with &#x27;Redrawing India&#x27; initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">Best Media Info</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">inspire young minds with &#x27;Redrawing India&#x27; initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://indiantelevision.com/television/tv-channels/kids/cartoon-network-launches-a-new-initiative-redrawing-india-220617" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Indian Television</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Redrawing India&#x27; - Cartoon Network launches a new initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">Indian Television</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Redrawing India&#x27; - Cartoon Network launches a new initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.adgully.com/cartoon-network-inspires-india-s-young-minds-with-redrawing-india-initiative-119142.html" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Adgully</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Cartoon Network inspires India&#x27;s young minds with &#x27;Redrawing India&#x27; initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">Adgully</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Cartoon Network inspires India&#x27;s young minds with &#x27;Redrawing India&#x27; initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.animationxpress.com/animation/with-six-talented-kids-cartoon-network-launches-redrawing-india-initiative/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">AnimationXpress</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">With six talented kids, Cartoon Network launches ‘Redrawing India’ initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">AnimationXpress</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">With six talented kids, Cartoon Network launches ‘Redrawing India’ initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.afaqs.com/companies/cartoon-network-inspires-indias-young-minds-with-redrawing-india-initiative" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">Afaqs</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Cartoon Network inspires India’s Young Minds with ‘Redrawing India’ Initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">Afaqs</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Cartoon Network inspires India’s Young Minds with ‘Redrawing India’ Initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
           <a href="https://www.medianews4u.com/cartoon-network-inspires-indias-young-minds-with-redrawing-india-initiative/" target="_blank" rel="noopener noreferrer"
-             class="yr-media-card glass-card glass-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
+             class="yr-media-card t-card t-card-hover rounded-2xl p-5 flex flex-col justify-between gap-4" data-mtype="online">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border text-[10px] font-bold uppercase bg-amber-400/15 text-amber-300 border-amber-400/30">Online News</span>
-                <span class="text-[11px] font-mono text-slate-400">17-Jun-22</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase t-pill">Online News</span>
+                <span class="text-[11px] font-mono t-muted">17-Jun-22</span>
               </div>
-              <p class="text-xs font-bold text-amber-200/90 mb-1">MediaNews4U</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Cartoon Network inspires India’s Young Minds with ‘Redrawing India’ Initiative</h3>
+              <p class="text-xs font-bold t-accent mb-1">MediaNews4U</p>
+              <h3 class="text-sm font-bold t-heading leading-snug">Cartoon Network inspires India’s Young Minds with ‘Redrawing India’ Initiative</h3>
             </div>
-            <span class="text-xs font-bold text-amber-300">Read Verified Article &nearr;</span>
+            <span class="text-xs font-bold t-accent">Read Article &nearr;</span>
           </a>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2022-06-19</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2022-06-19</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Amar Ujala</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
+              <p class="text-xs font-bold t-heading mb-1">Amar Ujala</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2022-06-11</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2022-06-11</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2022-06-10</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2022-06-10</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2022-04-27</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2022-04-27</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Amar Ujala</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
+              <p class="text-xs font-bold t-heading mb-1">Amar Ujala</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2022-04-27</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2022-04-27</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Chandigarh Kesari</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
+              <p class="text-xs font-bold t-heading mb-1">Chandigarh Kesari</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
 
-          <div class="yr-media-card glass-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
+          <div class="yr-media-card t-card rounded-2xl p-5 flex flex-col justify-between gap-3" data-mtype="print">
             <div>
               <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="px-2 py-0.5 rounded border bg-emerald-500/15 text-emerald-300 border-emerald-500/30 text-[10px] font-bold uppercase">Print Press</span>
-                <span class="text-[11px] font-mono text-slate-400">2022-04-27</span>
+                <span class="px-2.5 py-0.5 rounded-full t-pill-3 text-[10px] font-bold uppercase">Print Press</span>
+                <span class="text-[11px] font-mono t-muted">2022-04-27</span>
               </div>
-              <p class="text-xs font-bold text-emerald-200 mb-1">Dainik Bhaskar</p>
-              <h3 class="text-sm font-semibold text-white leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
+              <p class="text-xs font-bold t-heading mb-1">Dainik Bhaskar</p>
+              <h3 class="text-sm font-semibold t-body leading-snug">Multiple Guinness World Records &amp; North India Freestyle Expansion</h3>
             </div>
-            <span class="text-[11px] text-slate-400">Archived Newspaper Clipping &bull; Hindi</span>
+            <span class="text-[11px] t-muted">Archived Newspaper Clipping &bull; Hindi</span>
           </div>
         
           </div>
 
           <!-- Year-to-Year Navigation -->
-          <div class="pt-8 border-t border-white/[0.08] flex items-center justify-between">
-            <a href="../2021/" class="px-4 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-xs font-bold text-slate-200 touch-target inline-flex items-center">&larr; 2021</a>
-            <a href="../" class="text-xs font-bold text-slate-400 hover:text-amber-300">All Years</a>
-            <a href="../2023/" class="px-4 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-xs font-bold text-slate-200 touch-target inline-flex items-center">2023 &rarr;</a>
+          <div class="pt-8 border-t t-border flex items-center justify-between">
+            <a href="../2021/" class="t-btn-secondary px-4 py-2.5 rounded-xl text-xs font-bold touch-target inline-flex items-center">&larr; 2021</a>
+            <a href="../" class="text-xs font-bold t-accent hover:underline">All Years</a>
+            <a href="../2023/" class="t-btn-secondary px-4 py-2.5 rounded-xl text-xs font-bold touch-target inline-flex items-center">2023 &rarr;</a>
           </div>
         </section>
       </main>
@@ -356,8 +408,8 @@
             tabs.forEach(t => {
               const match = t.getAttribute('data-tab') === tabName;
               t.className = match
-                ? 'yr-tab px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 touch-target'
-                : 'yr-tab px-4 py-2.5 rounded-xl text-xs font-semibold bg-white/[0.05] text-slate-300 border border-white/10 touch-target';
+                ? 'yr-tab t-tab-active px-4 py-2.5 rounded-xl text-xs touch-target'
+                : 'yr-tab t-tab-idle px-4 py-2.5 rounded-xl text-xs touch-target';
             });
             cards.forEach(c => {
               const mt = c.getAttribute('data-mtype');
@@ -370,99 +422,114 @@
         })();
       </script>
     
-  <!-- Elegant Footer -->
-  <footer class="mt-20 border-t border-white/[0.08] bg-[#040508] text-slate-400">
+  <!-- Elegant Light Footer -->
+  <footer class="mt-20 t-footer t-muted">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08]">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b t-border">
         
         <div class="lg:col-span-4 space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-300 to-amber-600 flex items-center justify-center font-display font-black text-slate-950 text-sm">JJ</div>
+            <div class="w-9 h-9 rounded-xl t-btn-primary flex items-center justify-center font-display font-black text-sm">JJ</div>
             <div>
-              <span class="font-display font-bold text-white text-base block">JANVI JINDAL</span>
-              <span class="text-[11px] text-amber-400/90 font-semibold uppercase tracking-wider">Chandigarh, India</span>
+              <span class="font-display font-bold t-heading text-base block">JANVI JINDAL</span>
+              <span class="text-[11px] t-accent font-bold uppercase tracking-wider">Chandigarh, India</span>
             </div>
           </div>
-          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+          <p class="text-xs sm:text-sm t-body leading-relaxed max-w-sm">
             Indian Freestyle Skater, 11× Guinness World Record holder, 8× India Book of Records holder, National Champion, and youngest 2× Chandigarh State &amp; Municipal Corporation Awardee.
           </p>
-          <p class="text-xs text-amber-300/90 font-medium italic">
+          <p class="text-xs t-accent font-semibold italic">
             “म्हारी छोरियाँ छोरों से कम हैं के”
           </p>
           <div class="flex items-center gap-2.5 pt-1">
             <a href="https://www.instagram.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-amber-400/20 border border-white/10 hover:border-amber-400/40 flex items-center justify-center text-slate-300 hover:text-amber-300 transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             </a>
             <a href="https://www.youtube.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-red-500/20 border border-white/10 hover:border-red-500/40 flex items-center justify-center text-slate-300 hover:text-red-300 transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
             </a>
             <a href="https://www.facebook.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-blue-500/20 border border-white/10 hover:border-blue-500/40 flex items-center justify-center text-slate-300 hover:text-blue-300 transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
             <a href="https://www.x.com/skaterjanvi/" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"
-              class="w-10 h-10 rounded-xl bg-white/[0.05] hover:bg-white/15 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white transition-all">
+              class="w-10 h-10 rounded-xl t-btn-secondary flex items-center justify-center">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
           </div>
         </div>
 
         <div class="lg:col-span-2 space-y-3">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Journey</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="../../about-me/" class="hover:text-amber-300 transition-colors">About &amp; Story</a></li>
-            <li><a href="../../records/" class="hover:text-amber-300 transition-colors">Hall of Records</a></li>
-            <li><a href="../../gallery/" class="hover:text-amber-300 transition-colors">Photo Gallery</a></li>
+          <h4 class="text-xs font-bold uppercase tracking-widest t-heading">Journey</h4>
+          <ul class="space-y-2.5 text-sm t-body">
+            <li><a href="../../about-me/" class="hover:underline">About &amp; Story</a></li>
+            <li><a href="../../records/" class="hover:underline">Hall of Records</a></li>
+            <li><a href="../../gallery/" class="hover:underline">Photo Gallery</a></li>
           </ul>
         </div>
 
         <div class="lg:col-span-3 space-y-3">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white">India Skating &amp; Culture</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="../../bhangra-yoga/" class="hover:text-amber-300 transition-colors">Bhangra on Skates</a></li>
-            <li><a href="../../bhangra-yoga/#yoga" class="hover:text-amber-300 transition-colors">Yoga on Skates</a></li>
-            <li><a href="../../academy/" class="hover:text-amber-300 transition-colors">Skating Guide &amp; Gear (India)</a></li>
-            <li><a href="../../academy/#rules" class="hover:text-amber-300 transition-colors">RSFI Slalom Rules &amp; FAQs</a></li>
+          <h4 class="text-xs font-bold uppercase tracking-widest t-heading">Skating, Yoga &amp; Bhangra</h4>
+          <ul class="space-y-2.5 text-sm t-body">
+            <li><a href="../../bhangra-yoga/#bhangra" class="hover:underline">Bhangra on Skates &amp; FAQs</a></li>
+            <li><a href="../../bhangra-yoga/#yoga" class="hover:underline">Yoga on Skates &amp; FAQs</a></li>
+            <li><a href="../../academy/" class="hover:underline">Inline Skating Guide &amp; FAQs</a></li>
+            <li><a href="../../academy/#skateparks" class="hover:underline">Skateparks of India</a></li>
           </ul>
         </div>
 
         <div class="lg:col-span-3 space-y-3">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-white">Media &amp; Representation</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="../../media/" class="hover:text-amber-300 transition-colors">Media Archive (2018–2026)</a></li>
-            <li><a href="../../media/2025/" class="hover:text-amber-300 transition-colors">2025 Historic Coverage</a></li>
-            <li><a href="../../press-kit/" class="hover:text-amber-300 transition-colors">Official Press Kit</a></li>
-            <li><a href="../../contact-me/" class="hover:text-amber-300 transition-colors">Contact &amp; Inquiries</a></li>
+          <h4 class="text-xs font-bold uppercase tracking-widest t-heading">Media &amp; Representation</h4>
+          <ul class="space-y-2.5 text-sm t-body">
+            <li><a href="../../media/" class="hover:underline">Media Archive (2018–2026)</a></li>
+            <li><a href="../../media/2025/" class="hover:underline">2025 Historic Coverage</a></li>
+            <li><a href="../../press-kit/" class="hover:underline">Official Press Kit</a></li>
+            <li><a href="../../contact-me/" class="hover:underline">Contact &amp; Inquiries</a></li>
           </ul>
         </div>
 
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs t-muted">
         <p>&copy; 2026 Janvi Jindal. All rights reserved. Official website of Janvi Jindal, Chandigarh, India.</p>
-        <p>Official Handle: <span class="text-slate-300 font-semibold">@skaterjanvi</span></p>
+        <p>Official Handle: <span class="t-heading font-semibold">@skaterjanvi</span></p>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal (for Gallery & Press Photos) -->
-  <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-black/90 p-4 sm:p-8 flex items-center justify-center">
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-black/85 p-4 sm:p-8 flex items-center justify-center">
     <button id="lightbox-close" aria-label="Close Preview"
-      class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-xl flex items-center justify-center transition-colors">
+      class="absolute top-4 right-4 sm:top-6 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl flex items-center justify-center transition-colors">
       ✕
     </button>
     <div class="max-w-5xl w-full flex flex-col items-center gap-4">
-      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl border border-white/15 shadow-2xl object-contain">
-      <p id="lightbox-caption" class="text-sm sm:text-base text-slate-200 text-center max-w-2xl font-medium"></p>
+      <img id="lightbox-img" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl border border-white/20 shadow-2xl object-contain">
+      <p id="lightbox-caption" class="text-sm sm:text-base text-white text-center max-w-2xl font-medium"></p>
     </div>
   </div>
 
-  <!-- Core UI Interactivity -->
+  <!-- Core UI Interactivity + 5-Theme Live Switcher -->
   <script>
     (function() {
-      // Mobile Drawer Toggle
+      // 1. 5-Theme Preview Switcher (persists across every page!)
+      const themeBtns = document.querySelectorAll('[data-set-theme]');
+      function applyTheme(themeId) {
+        document.documentElement.setAttribute('data-theme', themeId);
+        try { localStorage.setItem('jj_preview_theme', themeId); } catch(e) {}
+        themeBtns.forEach(b => {
+          b.classList.toggle('active', b.getAttribute('data-set-theme') === themeId);
+        });
+      }
+      const currentTheme = document.documentElement.getAttribute('data-theme') || 'ivory-gold';
+      applyTheme(currentTheme);
+      themeBtns.forEach(b => {
+        b.addEventListener('click', () => applyTheme(b.getAttribute('data-set-theme')));
+      });
+
+      // 2. Mobile Drawer Toggle
       const btn = document.getElementById('mobile-nav-btn');
       const drawer = document.getElementById('mobile-nav-drawer');
       const openIco = document.getElementById('nav-icon-open');
@@ -478,7 +545,7 @@
         });
       }
 
-      // Smooth Scroll Reveal
+      // 3. Smooth Scroll Reveal
       const reveals = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((entries) => {
@@ -488,13 +555,13 @@
               io.unobserve(e.target);
             }
           });
-        }, { threshold: 0.08 });
+        }, { threshold: 0.06 });
         reveals.forEach(el => io.observe(el));
       } else {
         reveals.forEach(el => el.classList.add('visible'));
       }
 
-      // Global Lightbox Trigger
+      // 4. Global Lightbox Trigger
       const lb = document.getElementById('lightbox-modal');
       const lbImg = document.getElementById('lightbox-img');
       const lbCap = document.getElementById('lightbox-caption');
