@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Federer Sticky-Photo Scroll — Janvi Jindal Concept 16</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { overflow-x: clip; font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .portrait-img { object-fit: cover; object-position: center 20%; }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .marquee-track { display: flex; width: max-content; animation: marquee 24s linear infinite; }
+    h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;} .marquee-pause:hover .marquee-track{animation-play-state:paused;}
+  </style>
+</head>
+<body class="bg-[#FAF8F4] text-stone-900">
+
+  <div class="sticky top-0 z-[90] bg-slate-100/95 backdrop-blur-md border-b border-slate-300 px-3 py-2">
+    <div class="max-w-7xl mx-auto flex items-center gap-2 overflow-x-auto no-scrollbar">
+      <a href="../" class="px-3 py-1.5 rounded-full bg-slate-900 text-white text-[11px] font-bold whitespace-nowrap shrink-0">All 7 Concepts</a><a href="../01/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">01. Legacy Athlete Hub</a><a href="../09/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">09. Cinema Filmstrip</a><a href="../11/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">11. Federer Scroll-Down Legacy</a><a href="../12/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">12. Zendaya Opening Scroll</a><a href="../13/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">13. Hybrid 01 × 09 Cinema Legacy</a><a href="../14/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">14. Nike / Red Bull Chapter Scroll</a><a href="../15/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">15. Ivory &amp; Obsidian Monolith</a><a href="../16/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-amber-500 text-slate-950 font-extrabold">16. Federer Sticky-Photo Scroll</a><a href="../17/" class="px-3 py-1.5 rounded-full text-[11px] whitespace-nowrap shrink-0 transition-colors bg-white/90 text-slate-800 hover:bg-amber-100 border border-slate-300 font-semibold">17. RogerFederer.com 4-Slide Clone</a>
+    </div>
+  </div>
+
+  <!-- Opening Hero -->
+  <section class="relative min-h-[82vh] flex items-end pb-14 px-5 sm:px-10 bg-stone-950 text-white overflow-hidden">
+    <img src="../../assets/images/janvi_cu.jpg" alt="Janvi Jindal" class="absolute inset-0 w-full h-full object-cover opacity-55">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/40"></div>
+    <div class="relative max-w-7xl mx-auto w-full flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+      <div class="space-y-3 max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.28em] text-amber-300">Chandigarh, India &bull; 11× Guinness World Records</span>
+        <h1 class="serif text-5xl sm:text-8xl font-bold leading-[0.98]">Grace on Wheels.<br><span class="italic text-amber-300">A Legacy in Motion.</span></h1>
+      </div>
+      <a href="#fed-scroll-story" class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.25em] border-b border-amber-400 pb-2 self-start sm:self-end">
+        <span>Scroll the Story</span><span>&darr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Sticky Cross-Fading Photo + Scrolling Text Narrative (Desktop Sticky / Mobile Stacked) -->
+  <section id="fed-scroll-story" class="max-w-7xl mx-auto px-5 sm:px-10 py-16 sm:py-24">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="hidden lg:block lg:col-span-6 sticky top-24">
+        <div class="relative rounded-[28px] overflow-hidden shadow-2xl aspect-[4/5] bg-stone-200">
+          <img id="fed-stage-img" src="../../assets/images/janvi_cu.jpg" alt="Janvi Story Stage"
+               class="w-full h-full portrait-img transition-opacity duration-500">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent p-6">
+            <p id="fed-stage-cap" class="text-white text-sm font-semibold tracking-wide">Freestyle Inline Sit-Trick Portrait</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-6">
+        
+      <div class="fed-step min-h-[55vh] flex flex-col justify-center py-8 border-b border-stone-200/80 last:border-b-0 transition-opacity duration-500"
+           data-img="../../assets/images/janvi_cu.jpg" data-cap="Freestyle Inline Sit-Trick Portrait">
+        <div class="lg:hidden mb-5 rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
+          <img src="../../assets/images/janvi_cu.jpg" alt="Three Fearless River Jumps" class="w-full h-full portrait-img">
+        </div>
+        <span class="text-xs font-extrabold uppercase tracking-[0.25em] text-amber-700">Prologue &bull; Age 8 &bull; Rishikesh</span>
+        <h3 class="serif text-3xl sm:text-5xl font-bold text-stone-900 mt-2 leading-tight">Three Fearless River Jumps</h3>
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed mt-4 max-w-xl">During a family trip to Rishikesh, eight-year-old Janvi fearlessly completed three 20–30 ft cliff jumps—inspiring her father Munish Jindal to introduce her to Freestyle Skating.</p>
+      </div>
+    
+      <div class="fed-step min-h-[55vh] flex flex-col justify-center py-8 border-b border-stone-200/80 last:border-b-0 transition-opacity duration-500"
+           data-img="../../assets/images/rsfi_gold_2019.jpg" data-cap="57th RSFI National Championships Gold Medal">
+        <div class="lg:hidden mb-5 rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
+          <img src="../../assets/images/rsfi_gold_2019.jpg" alt="Dengue Recovery to Maiden National Gold" class="w-full h-full portrait-img">
+        </div>
+        <span class="text-xs font-extrabold uppercase tracking-[0.25em] text-amber-700">2019 &bull; Visakhapatnam Nationals</span>
+        <h3 class="serif text-3xl sm:text-5xl font-bold text-stone-900 mt-2 leading-tight">Dengue Recovery to Maiden National Gold</h3>
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed mt-4 max-w-xl">Discharged from hospital just 10 days before the 57th RSFI Nationals, Janvi stepped onto the rink and won Chandigarh & Northern India's first-ever Roller Freestyle National Gold.</p>
+      </div>
+    
+      <div class="fed-step min-h-[55vh] flex flex-col justify-center py-8 border-b border-stone-200/80 last:border-b-0 transition-opacity duration-500"
+           data-img="../../assets/images/state_award_2021_5.jpg" data-cap="Republic Day 2021 State Award (Art &amp; Culture)">
+        <div class="lg:hidden mb-5 rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
+          <img src="../../assets/images/state_award_2021_5.jpg" alt="Pioneering Bhangra &amp;amp; Yoga on Skates" class="w-full h-full portrait-img">
+        </div>
+        <span class="text-xs font-extrabold uppercase tracking-[0.25em] text-amber-700">2020 &bull; Lockdown Innovation</span>
+        <h3 class="serif text-3xl sm:text-5xl font-bold text-stone-900 mt-2 leading-tight">Pioneering Bhangra &amp; Yoga on Skates</h3>
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed mt-4 max-w-xl">When outdoor rinks closed, Janvi fused Punjabi Bhangra and Yoga postures with inline skating—earning an India Book of Records title, BBC features, and a citation on Wikipedia.</p>
+      </div>
+    
+      <div class="fed-step min-h-[55vh] flex flex-col justify-center py-8 border-b border-stone-200/80 last:border-b-0 transition-opacity duration-500"
+           data-img="../../assets/images/cs_chd_2025.jpg" data-cap="Chief Secretary UT Chandigarh Guinness Felicitation">
+        <div class="lg:hidden mb-5 rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
+          <img src="../../assets/images/cs_chd_2025.jpg" alt="11× Guinness World Records Before 18" class="w-full h-full portrait-img">
+        </div>
+        <span class="text-xs font-extrabold uppercase tracking-[0.25em] text-amber-700">2024–2025 &bull; Global History</span>
+        <h3 class="serif text-3xl sm:text-5xl font-bold text-stone-900 mt-2 leading-tight">11× Guinness World Records Before 18</h3>
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed mt-4 max-w-xl">Five Guinness World Records in 2024 and six more in 2025 made Janvi India's highest Guinness World Record-holding female athlete and second-highest sportsperson overall after Sachin Tendulkar.</p>
+      </div>
+    
+      <div class="fed-step min-h-[55vh] flex flex-col justify-center py-8 border-b border-stone-200/80 last:border-b-0 transition-opacity duration-500"
+           data-img="../../assets/images/state_award_2025_1.jpg" data-cap="Independence Day 2025 Chandigarh State Award (Sports)">
+        <div class="lg:hidden mb-5 rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
+          <img src="../../assets/images/state_award_2025_1.jpg" alt="Youngest 2× State &amp;amp; MC Awardee" class="w-full h-full portrait-img">
+        </div>
+        <span class="text-xs font-extrabold uppercase tracking-[0.25em] text-amber-700">2025 &bull; Independence Day</span>
+        <h3 class="serif text-3xl sm:text-5xl font-bold text-stone-900 mt-2 leading-tight">Youngest 2× State &amp; MC Awardee</h3>
+        <p class="text-base sm:text-lg text-stone-600 leading-relaxed mt-4 max-w-xl">Honoured twice with both the Chandigarh State Award and Municipal Corporation Award before turning 18—while scoring 85% (Class 10) and 89% (Class 12) purely through self-study.</p>
+      </div>
+    
+      </div>
+    </div>
+  </section>
+
+  <!-- Continuous Auto-Scrolling Photo + Text Gallery Band -->
+  <section class="py-14 bg-stone-100 border-y border-stone-200 overflow-hidden marquee-pause space-y-6">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 flex items-center justify-between">
+      <div>
+        <span class="text-xs font-extrabold uppercase tracking-[0.25em] text-amber-700">Moments in Motion</span>
+        <h2 class="serif text-3xl sm:text-4xl font-bold text-stone-900">Honours, Podiums &amp; Milestones</h2>
+      </div>
+      <a href="../../gallery/" class="text-xs font-bold uppercase tracking-wider text-amber-800 hover:underline">Full Gallery &rarr;</a>
+    </div>
+    <div class="marquee-track gap-5 px-4">
+      <div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/janvi_cu.jpg" alt="Freestyle Sit-Trick" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">Freestyle Sit-Trick</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/state_award_2025_1.jpg" alt="State Award 2025" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">State Award 2025</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/cs_chd_2025.jpg" alt="11× Guinness World Records" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">11× Guinness World Records</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/mc_award_2025_1.jpg" alt="MC Award 2025" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">MC Award 2025</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/state_award_2021_5.jpg" alt="State Award 2021" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">State Award 2021</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/rsfi_gold_2019.jpg" alt="Maiden National Gold" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">Maiden National Gold</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/cartoon_network_2022.jpg" alt="Cartoon Network #RedrawingIndia" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">Cartoon Network #RedrawingIndia</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/phogat_2021.jpg" alt="With Mahavir Singh Phogat" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">With Mahavir Singh Phogat</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/janvi_cu.jpg" alt="Freestyle Sit-Trick" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">Freestyle Sit-Trick</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/state_award_2025_1.jpg" alt="State Award 2025" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">State Award 2025</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/cs_chd_2025.jpg" alt="11× Guinness World Records" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">11× Guinness World Records</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/mc_award_2025_1.jpg" alt="MC Award 2025" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">MC Award 2025</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/state_award_2021_5.jpg" alt="State Award 2021" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">State Award 2021</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/rsfi_gold_2019.jpg" alt="Maiden National Gold" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">Maiden National Gold</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/cartoon_network_2022.jpg" alt="Cartoon Network #RedrawingIndia" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">Cartoon Network #RedrawingIndia</p></div><div class="shrink-0 w-72 sm:w-80 bg-white rounded-2xl overflow-hidden border border-stone-200 shadow-sm"><img src="../../assets/images/phogat_2021.jpg" alt="With Mahavir Singh Phogat" class="w-full aspect-[4/3] portrait-img"><p class="p-3.5 text-xs font-bold uppercase tracking-wider text-stone-700">With Mahavir Singh Phogat</p></div>
+    </div>
+  </section>
+
+  <!-- Bottom 3-Pillar Launchpad -->
+  <section class="max-w-7xl mx-auto px-5 sm:px-10 py-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+    <a href="../../about-me/" class="bg-white p-7 rounded-2xl border border-stone-200 hover:border-amber-600 transition-colors"><span class="text-xs font-bold text-amber-700 uppercase">Biography</span><h3 class="serif text-2xl font-bold mt-1">11-Chapter Story &rarr;</h3></a>
+    <a href="../../records/" class="bg-white p-7 rounded-2xl border border-stone-200 hover:border-amber-600 transition-colors"><span class="text-xs font-bold text-amber-700 uppercase">Achievements</span><h3 class="serif text-2xl font-bold mt-1">21 World &amp; National Records &rarr;</h3></a>
+    <a href="../../learn/" class="bg-white p-7 rounded-2xl border border-stone-200 hover:border-amber-600 transition-colors"><span class="text-xs font-bold text-amber-700 uppercase">Guides &amp; Parks</span><h3 class="serif text-2xl font-bold mt-1">Skating, Ice, Yoga &amp; Bhangra &rarr;</h3></a>
+  </section>
+
+  <script>
+    (function() {
+      const stageImg = document.getElementById('fed-stage-img');
+      const stageCap = document.getElementById('fed-stage-cap');
+      const steps = document.querySelectorAll('.fed-step');
+      if (stageImg && steps.length && 'IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              const nextSrc = e.target.getAttribute('data-img');
+              const nextCap = e.target.getAttribute('data-cap') || '';
+              if (nextSrc && stageImg.getAttribute('src') !== nextSrc) {
+                stageImg.style.opacity = '0.25';
+                setTimeout(() => {
+                  stageImg.src = nextSrc;
+                  if (stageCap) stageCap.textContent = nextCap;
+                  stageImg.style.opacity = '1';
+                }, 160);
+              }
+            }
+          });
+        }, { rootMargin: '-35% 0px -35% 0px', threshold: 0.1 });
+        steps.forEach(s => io.observe(s));
+      }
+    })();
+  </script>
+
+</body>
+</html>

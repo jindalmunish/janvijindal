@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Janvi Jindal — 11× Guinness World Record Holder | Official Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { overflow-x: clip; font-family: 'Plus Jakarta Sans', -apple-system, sans-serif; }
+    .portrait-img { object-fit: cover; object-position: center 20%; }
+    
+  @import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+  .bodoni { font-family: 'Libre Bodoni', 'Playfair Display', Georgia, serif; }
+  .rf-pop-item { opacity: 0; transform: translateY(34px) scale(0.96); transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1); }
+  .rf-curtain-panel.is-visible .rf-pop-1 { opacity: 1; transform: translateY(0) scale(1); transition-delay: 0.08s; }
+  .rf-curtain-panel.is-visible .rf-pop-2 { opacity: 1; transform: translateY(0) scale(1); transition-delay: 0.22s; }
+  .rf-curtain-panel.is-visible .rf-pop-3 { opacity: 1; transform: translateY(0) scale(1); transition-delay: 0.36s; }
+  .rf-curtain-panel.is-visible .rf-pop-4 { opacity: 1; transform: translateY(0) scale(1); transition-delay: 0.48s; }
+  .rf-custom-indicators { position: fixed; top: 50%; right: 1.25rem; transform: translateY(-50%); z-index: 60; display: flex; flex-direction: column; gap: 12px; transition: opacity 0.3s ease; }
+  .rf-ind-bar { width: 2.5px; height: 44px; background: #ffffff; opacity: 0.38; border: 0; padding: 0; cursor: pointer; transition: opacity 0.3s ease, transform 0.3s ease; }
+  .rf-ind-bar.active { opacity: 1; transform: scaleX(1.6); }
+
+  </style>
+</head>
+<body class="bg-[#FAF8F4] text-stone-900">
+  <!-- MAIN MENU ON TOP -->
+  <header class="sticky top-0 z-[80] bg-white/95 backdrop-blur-md border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../../" class="bodoni text-xl sm:text-2xl font-bold tracking-wide text-stone-900 shrink-0">JANVI JINDAL</a>
+      <nav class="hidden lg:flex items-center gap-6 text-xs font-bold uppercase tracking-widest text-stone-700">
+        <a href="../../about-me/" class="hover:text-amber-700">About</a>
+        <a href="../../records/" class="hover:text-amber-700">Records</a>
+        <a href="../../bhangra-yoga/" class="hover:text-amber-700">Bhangra &amp; Yoga</a>
+        <a href="../../learn/" class="hover:text-amber-700">Learn Hub</a>
+        <a href="../../academy/" class="hover:text-amber-700">Skating</a>
+        <a href="../../media/" class="hover:text-amber-700">Media</a>
+        <a href="../../gallery/" class="hover:text-amber-700">Gallery</a>
+        <a href="../../press-kit/" class="hover:text-amber-700">Press Kit</a>
+      </nav>
+      <div class="flex items-center gap-2.5">
+        <a href="../../contact-me/" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-stone-900 text-white text-[11px] font-bold uppercase tracking-wider">Contact</a>
+        <button id="rf-menu-btn" type="button" class="lg:hidden px-3 py-2 rounded-lg border border-stone-300 text-xs font-bold uppercase tracking-wider text-stone-800">
+          &#9776; Menu
+        </button>
+      </div>
+    </div>
+    <div id="rf-menu-drop" class="hidden lg:hidden bg-white border-b border-stone-200 px-6 py-4">
+      <div class="flex flex-col gap-3 text-xs font-bold uppercase tracking-widest text-stone-700">
+        <a href="../../about-me/">About</a>
+        <a href="../../records/">Records</a>
+        <a href="../../bhangra-yoga/">Bhangra &amp; Yoga</a>
+        <a href="../../learn/">Learn Hub (Skating, Ice, Yoga &amp; Bhangra)</a>
+        <a href="../../academy/">Skating &amp; Parks</a>
+        <a href="../../media/">Media</a>
+        <a href="../../gallery/">Gallery</a>
+        <a href="../../press-kit/">Press Kit</a>
+        <a href="../../contact-me/" class="text-amber-700">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Right-Edge Vertical Indicators -->
+  <div id="rf-indicators" class="rf-custom-indicators" aria-label="Slide Progress">
+    <button type="button" class="rf-ind-bar active" data-target="rf-panel-1" aria-label="Go to slide 01"></button><button type="button" class="rf-ind-bar " data-target="rf-panel-2" aria-label="Go to slide 02"></button><button type="button" class="rf-ind-bar " data-target="rf-panel-3" aria-label="Go to slide 03"></button><button type="button" class="rf-ind-bar " data-target="rf-panel-4" aria-label="Go to slide 04"></button>
+  </div>
+
+  <!-- 4 FULL-SCREEN CURTAIN-COVER SCROLLING PHOTOS WITH DYNAMIC POP-UP TEXT -->
+  <div id="rf-swipe-section" class="relative w-full">
+    
+      <section id="rf-panel-1" class="rf-curtain-panel sticky top-0 h-screen w-full overflow-hidden bg-stone-950 z-10 is-visible" data-idx="0">
+        <img src="../../assets/images/janvi_cu.jpg" alt="Janvi Jindal" class="absolute inset-0 w-full h-full portrait-img">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/40"></div>
+        <div class="absolute inset-x-0 bottom-16 sm:bottom-20 px-6 sm:px-14 max-w-7xl mx-auto z-10">
+          <div class="max-w-2xl space-y-3 text-white">
+            <span class="rf-pop-item rf-pop-1 text-xs font-bold uppercase tracking-[0.28em] text-amber-300 block">01 / 04</span>
+            <h2 class="rf-pop-item rf-pop-2 bodoni text-4xl sm:text-7xl font-medium leading-[1.05] drop-shadow-lg">Janvi Jindal</h2>
+            <p class="rf-pop-item rf-pop-3 bodoni text-lg sm:text-2xl text-stone-100/95 leading-snug drop-shadow">11× Guinness World Records • Chandigarh, India</p>
+            <div class="rf-pop-item rf-pop-4 pt-3">
+              <a href="../../about-me/" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-950 hover:bg-amber-300 transition-colors text-xs font-extrabold uppercase tracking-widest shadow-lg">
+                <span>Explore Her Story</span><span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      <section id="rf-panel-2" class="rf-curtain-panel sticky top-0 h-screen w-full overflow-hidden bg-stone-950 z-20 " data-idx="1">
+        <img src="../../assets/images/cs_chd_2025.jpg" alt="21 Records Before 18" class="absolute inset-0 w-full h-full portrait-img">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/40"></div>
+        <div class="absolute inset-x-0 bottom-16 sm:bottom-20 px-6 sm:px-14 max-w-7xl mx-auto z-10">
+          <div class="max-w-2xl space-y-3 text-white">
+            <span class="rf-pop-item rf-pop-1 text-xs font-bold uppercase tracking-[0.28em] text-amber-300 block">02 / 04</span>
+            <h2 class="rf-pop-item rf-pop-2 bodoni text-4xl sm:text-7xl font-medium leading-[1.05] drop-shadow-lg">21 Records Before 18</h2>
+            <p class="rf-pop-item rf-pop-3 bodoni text-lg sm:text-2xl text-stone-100/95 leading-snug drop-shadow">11 Guinness, 8 India Book, Asia &amp; Worldwide Book of Records</p>
+            <div class="rf-pop-item rf-pop-4 pt-3">
+              <a href="../../records/" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-950 hover:bg-amber-300 transition-colors text-xs font-extrabold uppercase tracking-widest shadow-lg">
+                <span>View Hall of Records</span><span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      <section id="rf-panel-3" class="rf-curtain-panel sticky top-0 h-screen w-full overflow-hidden bg-stone-950 z-30 " data-idx="2">
+        <img src="../../assets/images/state_award_2021_5.jpg" alt="Bhangra &amp; Yoga on Skates" class="absolute inset-0 w-full h-full portrait-img">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/40"></div>
+        <div class="absolute inset-x-0 bottom-16 sm:bottom-20 px-6 sm:px-14 max-w-7xl mx-auto z-10">
+          <div class="max-w-2xl space-y-3 text-white">
+            <span class="rf-pop-item rf-pop-1 text-xs font-bold uppercase tracking-[0.28em] text-amber-300 block">03 / 04</span>
+            <h2 class="rf-pop-item rf-pop-2 bodoni text-4xl sm:text-7xl font-medium leading-[1.05] drop-shadow-lg">Bhangra &amp; Yoga on Skates</h2>
+            <p class="rf-pop-item rf-pop-3 bodoni text-lg sm:text-2xl text-stone-100/95 leading-snug drop-shadow">Cited on Wikipedia • Honoured with Chandigarh State Award</p>
+            <div class="rf-pop-item rf-pop-4 pt-3">
+              <a href="../../bhangra-yoga/" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-950 hover:bg-amber-300 transition-colors text-xs font-extrabold uppercase tracking-widest shadow-lg">
+                <span>Explore Cultural Arts</span><span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      <section id="rf-panel-4" class="rf-curtain-panel sticky top-0 h-screen w-full overflow-hidden bg-stone-950 z-40 " data-idx="3">
+        <img src="../../assets/images/state_award_2025_1.jpg" alt="2× State &amp; MC Awardee" class="absolute inset-0 w-full h-full portrait-img">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/40"></div>
+        <div class="absolute inset-x-0 bottom-16 sm:bottom-20 px-6 sm:px-14 max-w-7xl mx-auto z-10">
+          <div class="max-w-2xl space-y-3 text-white">
+            <span class="rf-pop-item rf-pop-1 text-xs font-bold uppercase tracking-[0.28em] text-amber-300 block">04 / 04</span>
+            <h2 class="rf-pop-item rf-pop-2 bodoni text-4xl sm:text-7xl font-medium leading-[1.05] drop-shadow-lg">2× State &amp; MC Awardee</h2>
+            <p class="rf-pop-item rf-pop-3 bodoni text-lg sm:text-2xl text-stone-100/95 leading-snug drop-shadow">Only Public Figure in Chandigarh Honoured Twice Before Age 18</p>
+            <div class="rf-pop-item rf-pop-4 pt-3">
+              <a href="../../learn/" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-slate-950 hover:bg-amber-300 transition-colors text-xs font-extrabold uppercase tracking-widest shadow-lg">
+                <span>Open Learn Hub</span><span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+  </div>
+
+  <!-- CLOSING EDITORIAL TRIBUTE ABOUT JANVI JINDAL -->
+  <section class="relative z-50 bg-[#FAF8F4] border-t border-stone-200 px-6 py-20 sm:py-28">
+    <div class="max-w-4xl mx-auto text-center space-y-6">
+      <span class="text-xs font-extrabold uppercase tracking-[0.28em] text-amber-700 block">The Story Behind the Wheels</span>
+      <blockquote class="bodoni text-3xl sm:text-5xl font-medium italic text-stone-900 leading-snug">
+        “Nothing is impossible once you decide to do it.”
+      </blockquote>
+      <p class="text-sm sm:text-base text-stone-600 leading-relaxed max-w-2xl mx-auto">
+        What began with three fearless cliff jumps in Rishikesh at age eight—and daily footpath practice in Chandigarh with her father Munish Jindal without any formal skating academy—grew into <strong>21 World &amp; National Records before turning 18</strong>. Today, India’s highest Guinness World Record-holding female athlete continues to unite <strong>Skating, Yoga, Bhangra, and 89% academic merit</strong> while encouraging young kids across India to chase their own impossible.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3 pt-2">
+        <a href="../../about-me/" class="px-7 py-3.5 rounded-full bg-stone-900 text-white text-xs font-bold uppercase tracking-widest">Read Full Biography &rarr;</a>
+        <a href="../../learn/" class="px-7 py-3.5 rounded-full border border-stone-400 text-stone-900 text-xs font-bold uppercase tracking-widest">Explore Skating, Yoga &amp; Bhangra</a>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function() {
+      const menuBtn = document.getElementById('rf-menu-btn');
+      const menuDrop = document.getElementById('rf-menu-drop');
+      if (menuBtn && menuDrop) menuBtn.addEventListener('click', () => menuDrop.classList.toggle('hidden'));
+
+      const panels = Array.from(document.querySelectorAll('.rf-curtain-panel'));
+      const bars = Array.from(document.querySelectorAll('.rf-ind-bar'));
+      const indWrap = document.getElementById('rf-indicators');
+      const swipeSec = document.getElementById('rf-swipe-section');
+
+      bars.forEach((b, idx) => {
+        b.addEventListener('click', () => {
+          const targetY = swipeSec.offsetTop + idx * window.innerHeight;
+          window.scrollTo({ top: targetY, behavior: 'smooth' });
+        });
+      });
+
+      function onScroll() {
+        const secTop = swipeSec.offsetTop;
+        const secBottom = secTop + swipeSec.offsetHeight;
+        const y = window.scrollY;
+        const vh = window.innerHeight;
+
+        if (indWrap) {
+          const inStack = y < secBottom - vh * 0.45;
+          indWrap.style.opacity = inStack ? '1' : '0';
+          indWrap.style.pointerEvents = inStack ? 'auto' : 'none';
+        }
+
+        const rel = Math.max(0, y - secTop);
+        const activeIdx = Math.min(panels.length - 1, Math.floor((rel + vh * 0.42) / vh));
+
+        bars.forEach((b, i) => b.classList.toggle('active', i === activeIdx));
+        panels.forEach((p, i) => p.classList.toggle('is-visible', i <= activeIdx));
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+</body>
+</html>
