@@ -160,14 +160,26 @@
 
       <!-- Desktop Menu -->
       <div class="hidden xl:flex items-center gap-6 text-[13.5px]">
-        <a href="../" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Home</a><a href="../about-me/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">About</a><a href="../records/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Records</a><a href="../bhangra-yoga/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Bhangra & Yoga</a><a href="../learn/" class="t-accent font-bold transition-colors whitespace-nowrap">Learn</a><a href="../academy/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Skating & Parks</a><a href="../media/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Media</a><a href="../gallery/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Gallery</a><a href="../press-kit/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Press Kit</a>
+        <a href="../" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Home</a>
+        <a href="../about-me/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">About Me</a>
+        <a href="../gallery/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Gallery</a>
+        <a href="../media/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Media Reports</a>
+        <div class="relative group py-2">
+          <a href="../learn/" class="t-accent font-bold transition-colors whitespace-nowrap inline-flex items-center gap-1">India Guide <span aria-hidden="true" class="text-[11px]">&#9662;</span></a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-1 w-52 z-50">
+            <div class="t-card rounded-2xl p-2 shadow-xl border t-border flex flex-col gap-1 text-[13px]">
+              <a href="../skating/" class="px-3.5 py-2 rounded-xl t-body hover:opacity-80 font-semibold transition-colors">Indian Skating</a>
+              <a href="../bhangra/" class="px-3.5 py-2 rounded-xl t-body hover:opacity-80 font-semibold transition-colors">Bhangra</a>
+              <a href="../yoga/" class="px-3.5 py-2 rounded-xl t-body hover:opacity-80 font-semibold transition-colors">Yoga</a>
+            </div>
+          </div>
+        </div>
+        <a href="../press-kit/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Press Kit</a>
       </div>
 
       <!-- Desktop CTA + Mobile Trigger -->
       <div class="flex items-center gap-2.5">
-        <a href="../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl t-btn-primary font-display font-bold text-xs uppercase tracking-wider touch-target">
-          Contact
-        </a>
+        <a href="../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl t-btn-primary font-display font-bold text-xs uppercase tracking-wider touch-target">Contact Me</a>
         <button id="mobile-nav-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
           class="xl:hidden w-11 h-11 rounded-xl t-btn-secondary flex items-center justify-center">
           <svg id="nav-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -182,14 +194,25 @@
 
     <!-- Mobile & Tablet Slide Drawer -->
     <div id="mobile-nav-drawer" class="hidden xl:hidden px-4 pt-3 pb-6 space-y-1.5 shadow-xl border-b t-border" style="background-color: var(--card);">
-      <a href="../" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a><a href="../about-me/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About</a><a href="../records/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Records</a><a href="../bhangra-yoga/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Bhangra & Yoga</a><a href="../learn/" class="t-pill font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">Learn</a><a href="../academy/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Skating & Parks</a><a href="../media/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Media</a><a href="../gallery/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a><a href="../press-kit/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a><a href="../contact-me/" class="t-btn-primary block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact &amp; Inquiries</a>
+      <a href="../" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a>
+      <a href="../about-me/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About Me</a>
+      <a href="../gallery/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a>
+      <a href="../media/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Media Reports</a>
+      <a href="../learn/" class="t-pill font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">India Guide</a>
+      <div class="pl-4 space-y-1 border-l-2 t-border ml-4">
+        <a href="../skating/" class="t-body hover:opacity-80 font-medium block px-3 py-2 rounded-xl text-sm transition-all">Indian Skating</a>
+        <a href="../bhangra/" class="t-body hover:opacity-80 font-medium block px-3 py-2 rounded-xl text-sm transition-all">Bhangra</a>
+        <a href="../yoga/" class="t-body hover:opacity-80 font-medium block px-3 py-2 rounded-xl text-sm transition-all">Yoga</a>
+      </div>
+      <a href="../press-kit/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a>
+      <a href="../contact-me/" class="t-btn-primary block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact Me</a>
     </div>
   </nav>
 
       <header class="pt-12 sm:pt-20 pb-14 border-b t-border">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <a href="../learn/" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider t-accent hover:underline">
-            &larr; Back to Learn Hub
+            &larr; Back to India Guide
           </a>
           <div class="max-w-3xl space-y-4">
             <span class="text-xs font-extrabold uppercase tracking-[0.2em] t-accent">Punjab&#x27;s Folk Heritage &amp; Global Rhythm</span>
@@ -215,43 +238,43 @@
             <span class="text-xs font-extrabold uppercase tracking-[0.2em] t-accent">Dedicated Sub-Pages</span>
             <h2 class="text-3xl sm:text-4xl font-serif-display font-bold t-heading">Explore Bhangra Sub-Pages</h2>
           </div>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            
-          <a href="./instruments-rhythm/" class="t-card t-card-hover rounded-3xl p-6 flex flex-col justify-between group">
-            <div class="space-y-2.5">
-              <span class="inline-block px-2.5 py-1 rounded-full t-pill text-[11px] font-bold">Sound of Punjab</span>
-              <h3 class="text-lg font-display font-bold t-heading">Dhol, Folk Instruments &amp; Boliyan</h3>
-              <p class="text-xs sm:text-sm t-body leading-relaxed">How the double-headed Dhol, Tumbi, Chimta, Algoza, and Boliyan create Bhangra&#x27;s infectious beat.</p>
-            </div>
-            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">
-              Explore Details &amp; FAQs &rarr;
-            </span>
-          </a>
-        
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <a href="./folk-styles-competitions/" class="t-card t-card-hover rounded-3xl p-6 flex flex-col justify-between group">
             <div class="space-y-2.5">
-              <span class="inline-block px-2.5 py-1 rounded-full t-pill text-[11px] font-bold">Stage &amp; Cultural Tradition</span>
-              <h3 class="text-lg font-display font-bold t-heading">Folk Styles &amp; Competitions</h3>
-              <p class="text-xs sm:text-sm t-body leading-relaxed">Majha origins, 1953 Patiala stage revival, Jhumar, Luddi, Dhamaal, Giddha, and collegiate Bhangra.</p>
+              <span class="inline-block px-2.5 py-1 rounded-full t-pill text-[11px] font-bold">Origins &amp; Heritage</span>
+              <h3 class="text-lg font-display font-bold t-heading">History</h3>
+              <p class="text-xs sm:text-sm t-body leading-relaxed">Punjab’s Vaisakhi harvest roots, Majha origins, and the 1953 Patiala stage revival.</p>
             </div>
-            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">
-              Explore Details &amp; FAQs &rarr;
-            </span>
+            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">Explore History &rarr;</span>
           </a>
-        
-          <a href="./bhangra-on-skates/" class="t-card t-card-hover rounded-3xl p-6 flex flex-col justify-between group">
+
+          <a href="./instruments-rhythm/" class="t-card t-card-hover rounded-3xl p-6 flex flex-col justify-between group">
             <div class="space-y-2.5">
-              <span class="inline-block px-2.5 py-1 rounded-full t-pill text-[11px] font-bold">Wikipedia-Cited Innovation</span>
-              <h3 class="text-lg font-display font-bold t-heading">Bhangra on Skates</h3>
-              <p class="text-xs sm:text-sm t-body leading-relaxed">Janvi Jindal&#x27;s Chandigarh lockdown innovation uniting Punjabi folk dance with inline freestyle skating.</p>
+              <span class="inline-block px-2.5 py-1 rounded-full t-pill text-[11px] font-bold">Steps, Dhol &amp; Folk Music</span>
+              <h3 class="text-lg font-display font-bold t-heading">Types of Steps &amp; Instruments</h3>
+              <p class="text-xs sm:text-sm t-body leading-relaxed">Traditional Bhangra steps alongside the double-headed Dhol, Tumbi, Chimta, Algoza, and Boliyan.</p>
             </div>
-            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">
-              Explore Details &amp; FAQs &rarr;
-            </span>
+            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">Explore Steps &amp; Rhythm &rarr;</span>
           </a>
-        
+
+          <a href="./folk-styles-competitions/" class="t-card t-card-hover rounded-3xl p-6 flex flex-col justify-between group">
+            <div class="space-y-2.5">
+              <span class="inline-block px-2.5 py-1 rounded-full t-pill text-[11px] font-bold">Stage &amp; Modern Era</span>
+              <h3 class="text-lg font-display font-bold t-heading">Current Scenarios</h3>
+              <p class="text-xs sm:text-sm t-body leading-relaxed">Jhumar, Luddi, Dhamaal, Giddha, university circuits, and global Bhangra competitions today.</p>
+            </div>
+            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">Explore Competitions &rarr;</span>
+          </a>
+
+          <a href="./bhangra-on-skates/" class="t-card t-card-hover rounded-3xl p-6 flex flex-col justify-between group t-border-accent">
+            <div class="space-y-2.5">
+              <span class="inline-block px-2.5 py-1 rounded-full t-pill-2 text-[11px] font-bold">Includes: Bhangra on Skates</span>
+              <h3 class="text-lg font-display font-bold t-heading">Innovations in Bhangra</h3>
+              <p class="text-xs sm:text-sm t-body leading-relaxed">Modern creative fusions—highlighted by Janvi Jindal’s Wikipedia-cited <em>Bhangra on Skates</em>.</p>
+            </div>
+            <span class="mt-5 text-xs font-bold uppercase tracking-wider t-accent inline-flex items-center gap-1">Explore Bhangra on Skates &rarr;</span>
+          </a>
           </div>
-          
         </section>
 
         <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 reveal">

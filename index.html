@@ -46,12 +46,23 @@
   <header class="absolute top-0 inset-x-0 z-[80] text-white">
     <div class="max-w-7xl mx-auto px-5 sm:px-10 h-20 flex items-center justify-between gap-4">
       <a href="./" class="bodoni text-xl sm:text-2xl font-bold tracking-wider uppercase drop-shadow">JANVI JINDAL</a>
-      <nav class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-[0.2em] text-stone-100 drop-shadow">
-        <a href="./about-me/" class="hover:text-amber-300 transition-colors">About</a>
-        <a href="./learn/" class="hover:text-amber-300 transition-colors">Skating &middot; Yoga &middot; Bhangra</a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-[0.18em] text-stone-100 drop-shadow">
+        <a href="./" class="text-amber-300 transition-colors">Home</a>
+        <a href="./about-me/" class="hover:text-amber-300 transition-colors">About Me</a>
         <a href="./gallery/" class="hover:text-amber-300 transition-colors">Gallery</a>
+        <a href="./media/" class="hover:text-amber-300 transition-colors">Media Reports</a>
+        <div class="relative group py-2">
+          <a href="./learn/" class="hover:text-amber-300 transition-colors inline-flex items-center gap-1">India Guide <span aria-hidden="true" class="text-[10px]">&#9662;</span></a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-1 w-52 z-[90]">
+            <div class="rounded-2xl bg-stone-950/95 backdrop-blur-xl border border-white/15 p-2 shadow-2xl flex flex-col gap-1 text-[11px] font-bold uppercase tracking-[0.14em]">
+              <a href="./skating/" class="px-3.5 py-2.5 rounded-xl text-stone-100 hover:bg-white/10 hover:text-amber-300 transition-colors">Indian Skating</a>
+              <a href="./bhangra/" class="px-3.5 py-2.5 rounded-xl text-stone-100 hover:bg-white/10 hover:text-amber-300 transition-colors">Bhangra</a>
+              <a href="./yoga/" class="px-3.5 py-2.5 rounded-xl text-stone-100 hover:bg-white/10 hover:text-amber-300 transition-colors">Yoga</a>
+            </div>
+          </div>
+        </div>
         <a href="./press-kit/" class="hover:text-amber-300 transition-colors">Press Kit</a>
-        <a href="./contact-me/" class="px-4 py-2 rounded-full bg-white/15 hover:bg-amber-300 hover:text-slate-950 backdrop-blur-md border border-white/30 transition-all">Contact</a>
+        <a href="./contact-me/" class="px-4 py-2 rounded-full bg-white/15 hover:bg-amber-300 hover:text-slate-950 backdrop-blur-md border border-white/30 transition-all">Contact Me</a>
       </nav>
       <button id="rf-menu-btn" type="button" class="md:hidden px-3.5 py-2 rounded-full bg-black/40 backdrop-blur-md border border-white/30 text-xs font-bold uppercase tracking-wider">
         &#9776; Menu
@@ -59,11 +70,18 @@
     </div>
     <div id="rf-menu-drop" class="hidden md:hidden mx-4 rounded-2xl bg-stone-950/95 backdrop-blur-xl border border-white/15 px-6 py-5 shadow-2xl">
       <div class="flex flex-col gap-3.5 text-xs font-bold uppercase tracking-[0.2em] text-stone-100">
-        <a href="./about-me/">About</a>
-        <a href="./learn/" class="text-amber-300">Skating &middot; Yoga &middot; Bhangra</a>
+        <a href="./" class="text-amber-300">Home</a>
+        <a href="./about-me/">About Me</a>
         <a href="./gallery/">Gallery</a>
+        <a href="./media/">Media Reports</a>
+        <a href="./learn/" class="text-amber-300">India Guide</a>
+        <div class="pl-4 flex flex-col gap-2 text-[11px] text-stone-300 border-l border-white/15">
+          <a href="./skating/">Indian Skating</a>
+          <a href="./bhangra/">Bhangra</a>
+          <a href="./yoga/">Yoga</a>
+        </div>
         <a href="./press-kit/">Press Kit</a>
-        <a href="./contact-me/">Contact</a>
+        <a href="./contact-me/">Contact Me</a>
       </div>
     </div>
   </header>

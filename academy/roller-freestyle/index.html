@@ -176,14 +176,26 @@
 
       <!-- Desktop Menu -->
       <div class="hidden xl:flex items-center gap-6 text-[13.5px]">
-        <a href="../../" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Home</a><a href="../../about-me/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">About</a><a href="../../records/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Records</a><a href="../../bhangra-yoga/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Bhangra & Yoga</a><a href="../../learn/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Learn</a><a href="../../academy/" class="t-accent font-bold transition-colors whitespace-nowrap">Skating & Parks</a><a href="../../media/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Media</a><a href="../../gallery/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Gallery</a><a href="../../press-kit/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Press Kit</a>
+        <a href="../../" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Home</a>
+        <a href="../../about-me/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">About Me</a>
+        <a href="../../gallery/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Gallery</a>
+        <a href="../../media/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Media Reports</a>
+        <div class="relative group py-2">
+          <a href="../../learn/" class="t-accent font-bold transition-colors whitespace-nowrap inline-flex items-center gap-1">India Guide <span aria-hidden="true" class="text-[11px]">&#9662;</span></a>
+          <div class="hidden group-hover:block absolute left-0 top-full pt-1 w-52 z-50">
+            <div class="t-card rounded-2xl p-2 shadow-xl border t-border flex flex-col gap-1 text-[13px]">
+              <a href="../../skating/" class="px-3.5 py-2 rounded-xl t-body hover:opacity-80 font-semibold transition-colors">Indian Skating</a>
+              <a href="../../bhangra/" class="px-3.5 py-2 rounded-xl t-body hover:opacity-80 font-semibold transition-colors">Bhangra</a>
+              <a href="../../yoga/" class="px-3.5 py-2 rounded-xl t-body hover:opacity-80 font-semibold transition-colors">Yoga</a>
+            </div>
+          </div>
+        </div>
+        <a href="../../press-kit/" class="t-body hover:opacity-75 font-medium transition-colors whitespace-nowrap">Press Kit</a>
       </div>
 
       <!-- Desktop CTA + Mobile Trigger -->
       <div class="flex items-center gap-2.5">
-        <a href="../../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl t-btn-primary font-display font-bold text-xs uppercase tracking-wider touch-target">
-          Contact
-        </a>
+        <a href="../../contact-me/" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl t-btn-primary font-display font-bold text-xs uppercase tracking-wider touch-target">Contact Me</a>
         <button id="mobile-nav-btn" type="button" aria-label="Open Navigation Menu" aria-expanded="false"
           class="xl:hidden w-11 h-11 rounded-xl t-btn-secondary flex items-center justify-center">
           <svg id="nav-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -198,7 +210,18 @@
 
     <!-- Mobile & Tablet Slide Drawer -->
     <div id="mobile-nav-drawer" class="hidden xl:hidden px-4 pt-3 pb-6 space-y-1.5 shadow-xl border-b t-border" style="background-color: var(--card);">
-      <a href="../../" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a><a href="../../about-me/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About</a><a href="../../records/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Records</a><a href="../../bhangra-yoga/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Bhangra & Yoga</a><a href="../../learn/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Learn</a><a href="../../academy/" class="t-pill font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">Skating & Parks</a><a href="../../media/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Media</a><a href="../../gallery/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a><a href="../../press-kit/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a><a href="../../contact-me/" class="t-btn-primary block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact &amp; Inquiries</a>
+      <a href="../../" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Home</a>
+      <a href="../../about-me/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">About Me</a>
+      <a href="../../gallery/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Gallery</a>
+      <a href="../../media/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Media Reports</a>
+      <a href="../../learn/" class="t-pill font-bold block px-4 py-3 rounded-xl text-base transition-all touch-target">India Guide</a>
+      <div class="pl-4 space-y-1 border-l-2 t-border ml-4">
+        <a href="../../skating/" class="t-body hover:opacity-80 font-medium block px-3 py-2 rounded-xl text-sm transition-all">Indian Skating</a>
+        <a href="../../bhangra/" class="t-body hover:opacity-80 font-medium block px-3 py-2 rounded-xl text-sm transition-all">Bhangra</a>
+        <a href="../../yoga/" class="t-body hover:opacity-80 font-medium block px-3 py-2 rounded-xl text-sm transition-all">Yoga</a>
+      </div>
+      <a href="../../press-kit/" class="t-body hover:opacity-80 font-medium block px-4 py-3 rounded-xl text-base transition-all touch-target">Press Kit</a>
+      <a href="../../contact-me/" class="t-btn-primary block text-center mt-2 px-4 py-3.5 rounded-xl font-bold text-sm uppercase tracking-wider touch-target">Contact Me</a>
     </div>
   </nav>
 
