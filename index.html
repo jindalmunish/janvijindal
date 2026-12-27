@@ -274,14 +274,14 @@
           const isAct = (i === activeIdx);
           if (isAct) {
             return `
-              <button type="button" class="w-full text-left p-4 sm:p-5 rounded-2xl bg-stone-900 text-white transition-all shadow-md" data-duo="${i}">
+              <div role="button" tabindex="0" class="w-full text-left p-4 sm:p-5 rounded-2xl bg-stone-900 text-white transition-all shadow-md cursor-pointer" data-duo="${i}">
                 <div class="flex items-center justify-between gap-2">
                   <span class="text-sm font-extrabold">${item[0]}</span>
                   <span class="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center text-xs font-bold">&minus;</span>
                 </div>
                 <p class="text-xs sm:text-sm text-stone-200 mt-2 leading-relaxed">${item[2]}</p>
                 <a href="${item[3]}" class="inline-block mt-2.5 text-[11px] font-bold uppercase tracking-wider text-amber-300 hover:underline">Explore &rarr;</a>
-              </button>
+              </div>
             `;
           }
           return `
