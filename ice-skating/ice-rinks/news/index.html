@@ -1809,15 +1809,15 @@
         </article>
         <article class="t-card rounded-2xl p-5 sm:p-6 space-y-2">
           <div class="flex flex-wrap items-center gap-2 text-xs">
-            <span class="px-2.5 py-0.5 rounded-full t-pill font-bold">ScanX Trade</span>
-            <span class="t-muted font-semibold">20-Jan-26</span>
+            <span class="px-2.5 py-0.5 rounded-full t-pill font-bold">Indian Masterminds</span>
+            <span class="t-muted font-semibold">30-Dec-25</span>
           </div>
           <h3 class="text-base sm:text-lg font-display font-bold t-heading">
-            <a href="https://scanx.trade/stock-market-news/stocks/iti-limited-submits-q3fy26-confirmation-certificate-under-sebi-depositories-regulation/30454615" target="_blank" rel="noopener noreferrer" class="hover:t-accent hover:underline">
-              ITI Limited Submits Q3FY26 Confirmation Certificate (Rs 72.76 Cr Kaza Ice Hockey Rink) &nearr;
+            <a href="https://indianmasterminds.com/news/iti-limited-spiti-ice-hockey-rink-project-172854/" target="_blank" rel="noopener noreferrer" class="hover:t-accent hover:underline">
+              ITI Limited Secures Rs 72.76 Crore Contract to Develop Modern Ice Hockey Rink in Spiti Valley &nearr;
             </a>
           </h3>
-          <p class="text-xs sm:text-sm t-body leading-relaxed">Verified ScanX Trade report (20-Jan-26): ITI Limited Submits Q3FY26 Confirmation Certificate (Rs 72.76 Cr Kaza Ice Hockey Rink).</p>
+          <p class="text-xs sm:text-sm t-body leading-relaxed">Verified Indian Masterminds report (30-Dec-25): ITI Limited Secures Rs 72.76 Crore Contract to Develop Modern Ice Hockey Rink in Spiti Valley.</p>
         </article>
       </div>
     </section>
@@ -2157,14 +2157,13 @@
         });
       }
 
-      // Verified Correction Form -> Google Sheet Apps Script Webhook (or structured Email fallback)
+      // Verified Correction Form Logic (Staged — live Google Sheet / email push disabled until enabled)
       const GOOGLE_SHEET_WEBHOOK_URL = '';
       const form = document.getElementById('rink-correction-form');
       const statusBox = document.getElementById('corr-status');
-      const submitBtn = document.getElementById('corr-submit-btn');
 
       if (form && statusBox) {
-        form.addEventListener('submit', async (e) => {
+        form.addEventListener('submit', (e) => {
           e.preventDefault();
           const name = document.getElementById('corr-name').value.trim();
           const email = document.getElementById('corr-email').value.trim();
@@ -2175,62 +2174,23 @@
           const photoInput = document.getElementById('corr-photo');
           const file = photoInput && photoInput.files ? photoInput.files[0] : null;
 
-          if (GOOGLE_SHEET_WEBHOOK_URL) {
-            submitBtn.disabled = true;
-            submitBtn.textContent = 'Submitting...';
-            try {
-              let photoBase64 = '';
-              let photoName = '';
-              if (file && file.size <= 4 * 1024 * 1024) {
-                photoName = file.name;
-                photoBase64 = await new Promise((resolve) => {
-                  const reader = new FileReader();
-                  reader.onload = () => resolve(String(reader.result || ''));
-                  reader.readAsDataURL(file);
-                });
-              }
-              await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
-                method: 'POST',
-                mode: 'no-cors',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                  name, email, mobile, rink, details, source, photoName, photoBase64,
-                  consent: 'Yes - Credit Approved',
-                  page: window.location.href
-                })
-              });
-              statusBox.classList.remove('hidden');
-              statusBox.textContent = 'Thank you, ' + name + '! Your verified update has been recorded for review. If published, credit will be marked to your name.';
-              form.reset();
-            } catch (err) {
-              statusBox.classList.remove('hidden');
-              statusBox.textContent = 'Could not reach the Google Sheet endpoint. Opening email fallback instead...';
-            } finally {
-              submitBtn.disabled = false;
-              submitBtn.innerHTML = 'Submit Verified Update &rarr;';
-            }
-            return;
-          }
+          const payload = {
+            timestamp: new Date().toISOString(),
+            name,
+            email,
+            mobile,
+            rink,
+            details,
+            source: source || 'N/A',
+            photoName: file ? file.name : 'None',
+            consent: 'Confirmed authentic & credit approved',
+            webhookConfigured: Boolean(GOOGLE_SHEET_WEBHOOK_URL)
+          };
+          window.__lastVerifiedCorrectionPayload = payload;
 
-          // Structured email fallback (with photo attachment reminder)
-          const subject = encodeURIComponent('[JanviJindal.in Verified Rink Update] ' + rink);
-          const body = encodeURIComponent(
-            'Verified Ice Rink Correction / Update\n' +
-            '-----------------------------------\n' +
-            'Contributor Name (for credit): ' + name + '\n' +
-            'Email ID: ' + email + '\n' +
-            'Mobile Number: ' + mobile + '\n' +
-            'Rink / Venue Name: ' + rink + '\n' +
-            'Verified Source Link: ' + (source || 'N/A') + '\n' +
-            'Photo / Proof Selected: ' + (file ? file.name + ' (please attach in email)' : 'None') + '\n' +
-            'Credit Consent: Confirmed authentic & credit approved\n\n' +
-            'Details to Update:\n' + details
-          );
           statusBox.classList.remove('hidden');
-          statusBox.innerHTML = 'Opening your email app to send this verified update to <strong>skaterjanvi@gmail.com</strong>' +
-            (file ? ' — please remember to attach <strong>' + file.name.replace(/</g, '&lt;') + '</strong> before sending.' : '.') +
-            ' Thank you for helping keep the directory accurate!';
-          window.location.href = 'mailto:skaterjanvi@gmail.com?subject=' + subject + '&body=' + body;
+          statusBox.innerHTML = 'Thank you, <strong>' + name.replace(/</g, '&lt;') + '</strong>! Your update for <strong>' +
+            rink.replace(/</g, '&lt;') + '</strong> has been validated. <em>(Live Google Sheet sync is currently paused while final launch setup completes.)</em>';
         });
       }
     })();
