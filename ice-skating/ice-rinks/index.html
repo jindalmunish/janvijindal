@@ -116,7 +116,7 @@
 }
 </script>
 </head>
-<body class="antialiased">
+<body class="overflow-x-hidden antialiased">
 
   <!-- Sticky Light Editorial Navigation -->
   <nav class="sticky top-0 z-50 t-nav">
@@ -2010,6 +2010,83 @@
       </div>
     
     </section>
+  
+    <!-- Verified Community Correction & Update Card -->
+    <section id="submit-correction" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
+      <div class="t-card rounded-3xl p-6 sm:p-8 t-border-accent space-y-5">
+        <div class="space-y-2">
+          <span class="inline-block px-3 py-1 rounded-full t-pill text-xs font-bold">Community Verification &bull; Credit Given</span>
+          <h2 class="text-2xl sm:text-3xl font-serif-display font-bold t-heading leading-snug">
+            Submit a Verified Correction or Rink Update
+          </h2>
+          <p class="text-xs sm:text-sm t-body leading-relaxed">
+            To keep India&rsquo;s Ice Rinks Directory <strong>100% authentic and trustworthy</strong>, please submit <strong>only verified, factual updates</strong> backed by an official website/news link, phone/date confirmation, or on-site photo. Unverified claims are not published. <strong>Published contributors will be credited by name on the site.</strong>
+          </p>
+        </div>
+
+        <form id="rink-correction-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="space-y-1.5">
+            <label for="corr-name" class="block text-xs font-bold t-heading uppercase tracking-wider">Your Full Name <span class="t-accent">*</span></label>
+            <input id="corr-name" name="name" type="text" required placeholder="For public credit if published"
+              class="w-full px-4 py-3 rounded-xl t-input text-base touch-target" style="font-size:16px;">
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="corr-email" class="block text-xs font-bold t-heading uppercase tracking-wider">Email ID <span class="t-accent">*</span></label>
+            <input id="corr-email" name="email" type="email" required placeholder="you@example.com"
+              class="w-full px-4 py-3 rounded-xl t-input text-base touch-target" style="font-size:16px;">
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="corr-mobile" class="block text-xs font-bold t-heading uppercase tracking-wider">Mobile Number <span class="t-accent">*</span></label>
+            <input id="corr-mobile" name="mobile" type="tel" required placeholder="+91 98XXXXXXXX (for quick verification)"
+              class="w-full px-4 py-3 rounded-xl t-input text-base touch-target" style="font-size:16px;">
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="corr-rink" class="block text-xs font-bold t-heading uppercase tracking-wider">Rink / Venue Name <span class="t-accent">*</span></label>
+            <input id="corr-rink" name="rink" type="text" required placeholder="e.g. Himadri Ice Rink, Shimla, or New Rink"
+              class="w-full px-4 py-3 rounded-xl t-input text-base touch-target" style="font-size:16px;">
+          </div>
+
+          <div class="sm:col-span-2 space-y-1.5">
+            <label for="corr-details" class="block text-xs font-bold t-heading uppercase tracking-wider">Verified Details to Update <span class="t-accent">*</span></label>
+            <textarea id="corr-details" name="details" rows="3" required placeholder="Share exact timings, entry fees, address, status (open/closed), or news correction..."
+              class="w-full px-4 py-3 rounded-xl t-input text-base" style="font-size:16px;"></textarea>
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="corr-source" class="block text-xs font-bold t-heading uppercase tracking-wider">Verified Source Link (Official / News / Maps)</label>
+            <input id="corr-source" name="source" type="url" placeholder="https://..."
+              class="w-full px-4 py-3 rounded-xl t-input text-base touch-target" style="font-size:16px;">
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="corr-photo" class="block text-xs font-bold t-heading uppercase tracking-wider">Photo / Proof Attachment (Optional)</label>
+            <input id="corr-photo" name="photo" type="file" accept="image/*,.pdf"
+              class="w-full px-3 py-2.5 rounded-xl t-input text-sm touch-target">
+          </div>
+
+          <div class="sm:col-span-2 pt-1">
+            <label class="flex items-start gap-3 cursor-pointer text-xs sm:text-sm t-body">
+              <input id="corr-consent" type="checkbox" required class="mt-1 w-4 h-4 shrink-0 accent-amber-700">
+              <span>I confirm that this information is authentic and verifiable, and I consent to my name being credited on <strong>JanviJindal.in</strong> if published.</span>
+            </label>
+          </div>
+
+          <div class="sm:col-span-2 flex flex-wrap items-center gap-3 pt-1">
+            <button type="submit" id="corr-submit-btn"
+              class="t-btn-primary px-6 py-3.5 rounded-xl font-display font-bold text-xs uppercase tracking-wider touch-target w-full sm:w-auto">
+              Submit Verified Update &rarr;
+            </button>
+            <span class="text-[11px] t-muted">Stored for editorial verification before publishing.</span>
+          </div>
+
+          <div id="corr-status" class="sm:col-span-2 hidden rounded-2xl t-card-soft p-4 text-xs sm:text-sm t-heading font-medium"></div>
+        </form>
+      </div>
+    </section>
+
   </main>
 
   <script>
@@ -2208,6 +2285,105 @@
         if (lbClose) lbClose.addEventListener('click', closeLb);
         lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+      }
+    })();
+  </script>
+
+  <!-- Mobile-Friendly Floating Quick Navigation -->
+  <div id="floating-nav-bar" class="fixed bottom-4 right-4 z-40 flex items-center gap-2 max-w-[calc(100vw-2rem)]">
+    
+    <button type="button" id="go-top-btn"
+      class="t-btn-primary min-h-[44px] px-4 py-2.5 rounded-full shadow-lg text-xs font-bold uppercase tracking-wider inline-flex items-center gap-1.5"
+      aria-label="Go to top of page">
+      &uarr; Top
+    </button>
+  </div>
+
+  <script>
+    (function() {
+      // Go to Top smooth scroll
+      const topBtn = document.getElementById('go-top-btn');
+      if (topBtn) {
+        topBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // Verified Correction Form -> Google Sheet Apps Script Webhook (or structured Email fallback)
+      const GOOGLE_SHEET_WEBHOOK_URL = '';
+      const form = document.getElementById('rink-correction-form');
+      const statusBox = document.getElementById('corr-status');
+      const submitBtn = document.getElementById('corr-submit-btn');
+
+      if (form && statusBox) {
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const name = document.getElementById('corr-name').value.trim();
+          const email = document.getElementById('corr-email').value.trim();
+          const mobile = document.getElementById('corr-mobile').value.trim();
+          const rink = document.getElementById('corr-rink').value.trim();
+          const details = document.getElementById('corr-details').value.trim();
+          const source = document.getElementById('corr-source').value.trim();
+          const photoInput = document.getElementById('corr-photo');
+          const file = photoInput && photoInput.files ? photoInput.files[0] : null;
+
+          if (GOOGLE_SHEET_WEBHOOK_URL) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting...';
+            try {
+              let photoBase64 = '';
+              let photoName = '';
+              if (file && file.size <= 4 * 1024 * 1024) {
+                photoName = file.name;
+                photoBase64 = await new Promise((resolve) => {
+                  const reader = new FileReader();
+                  reader.onload = () => resolve(String(reader.result || ''));
+                  reader.readAsDataURL(file);
+                });
+              }
+              await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  name, email, mobile, rink, details, source, photoName, photoBase64,
+                  consent: 'Yes - Credit Approved',
+                  page: window.location.href
+                })
+              });
+              statusBox.classList.remove('hidden');
+              statusBox.textContent = 'Thank you, ' + name + '! Your verified update has been recorded for review. If published, credit will be marked to your name.';
+              form.reset();
+            } catch (err) {
+              statusBox.classList.remove('hidden');
+              statusBox.textContent = 'Could not reach the Google Sheet endpoint. Opening email fallback instead...';
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = 'Submit Verified Update &rarr;';
+            }
+            return;
+          }
+
+          // Structured email fallback (with photo attachment reminder)
+          const subject = encodeURIComponent('[JanviJindal.in Verified Rink Update] ' + rink);
+          const body = encodeURIComponent(
+            'Verified Ice Rink Correction / Update\n' +
+            '-----------------------------------\n' +
+            'Contributor Name (for credit): ' + name + '\n' +
+            'Email ID: ' + email + '\n' +
+            'Mobile Number: ' + mobile + '\n' +
+            'Rink / Venue Name: ' + rink + '\n' +
+            'Verified Source Link: ' + (source || 'N/A') + '\n' +
+            'Photo / Proof Selected: ' + (file ? file.name + ' (please attach in email)' : 'None') + '\n' +
+            'Credit Consent: Confirmed authentic & credit approved\n\n' +
+            'Details to Update:\n' + details
+          );
+          statusBox.classList.remove('hidden');
+          statusBox.innerHTML = 'Opening your email app to send this verified update to <strong>skaterjanvi@gmail.com</strong>' +
+            (file ? ' — please remember to attach <strong>' + file.name.replace(/</g, '&lt;') + '</strong> before sending.' : '.') +
+            ' Thank you for helping keep the directory accurate!';
+          window.location.href = 'mailto:skaterjanvi@gmail.com?subject=' + subject + '&body=' + body;
+        });
       }
     })();
   </script>
